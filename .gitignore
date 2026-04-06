@@ -1,0 +1,4 @@
+venv/
+.env
+tickets.csv
+issues_jira.json
