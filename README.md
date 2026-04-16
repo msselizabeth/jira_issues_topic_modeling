@@ -36,16 +36,16 @@ pip install -r requirements.txt
 
 A `.env` file must be created in the root directory to store secure credentials and date ranges.
 
-    - Copy the provided template: `cp env.example .env`
+- Copy the provided template: `cp env.example .env`
+- Open .env and fill in:
 
-    - Open .env and fill in:
-        * Your Jira API credentials and domain.
-        * The START_DATE and END_DATE variables to define the time period for the analysis.
-        * Your GEMINI_API_KEY.
+  * Your Jira API credentials and domain.
+  * The START_DATE and END_DATE variables to define the time period for the analysis.
+  * Your GEMINI_API_KEY.
 
 ### How to Run the Analysis
 
-##### Step 1: Prepare the Dataset
+#### Step 1: Prepare the Dataset
 Fetch the data and format it for modeling using the following command:
 
 ```
@@ -55,15 +55,9 @@ python main.py
 **OR via VSCode Run(see image):**
 ![Run Main PY](./readme_imgs/run_main.png)
 
-*What happens during execution?*
-
-    - fetch_tickets.py is triggered automatically, downloading raw data into issues_jira.json.
-
-    - create_dataset.py processes the JSON into a clean tickets.csv file.
-
 **Success indicator:** Seeing both of these newly created files in your directory means the execution went well.
 
-##### Step 2: Run the Model
+#### Step 2: Run the Model
 
 The core clustering, LLM analysis, and visualization process is built into a Jupyter Notebook for interactive execution and visual feedback.
 
@@ -91,20 +85,15 @@ The core clustering, LLM analysis, and visualization process is built into a Jup
 
     **Cell 9-10 (Reporting & Visuals):** Calculates Time to Resolution (TTR), displays business metric charts inline, and generates a final dataset.
 
-##### Step 3: Review the Results
-
-    Once the final cell completes, you can view the charts directly inside the notebook.
-
-    In the `reports` folder:
-    * `master_ticket_analysis_report.csv`: The complete, ticket-by-ticket breakdown with assigned root causes and TTR.
-
-    * `metric_1_tickets_per_cause.png`: Bar chart of ticket volume by root cause.
-
-    * `metric_2_tickets_per_theme.png`: Bar chart of ticket volume by specific theme.
-
-    * `metric_3_time_per_cause.png`: Bar chart showing average resolution time by root cause.
-
-    * `metric_4_time_per_theme.png`: Bar chart showing average resolution time by theme.
+#### Step 3: Review the Results
+   Once the final cell completes, you can view the charts directly inside the notebook.
+   
+   In the `reports` folder:
+   * `master_ticket_analysis_report.csv`: The complete, ticket-by-ticket breakdown with assigned root causes and TTR.
+   * `metric_1_tickets_per_cause.png`: Bar chart of ticket volume by root cause.
+   * `metric_2_tickets_per_theme.png`: Bar chart of ticket volume by specific theme.
+   * `metric_3_time_per_cause.png`: Bar chart showing average resolution time by root cause.
+   *  `metric_4_time_per_theme.png`: Bar chart showing average resolution time by theme.
 
 #### Support
 
