@@ -1,0 +1,1436 @@
+Ticket Key,Large Theme ID,Theme Name (LLM),Root Cause (LLM),key,created,resolution
+CSD-9473,-1,Outlier (Noise),N/A (Outlier),CSD-9473,2026-03-31T15:55:48.344+0100,0 days 01:27:42.245000
+CSD-9472,7,API Rate Limiting,External API/System Issue,CSD-9472,2026-03-31T09:14:55.424+0100,0 days 01:51:06.023000
+CSD-9469,-1,Outlier (Noise),N/A (Outlier),CSD-9469,2026-03-26T17:18:43.049+0000,0 days 18:28:21.965000
+CSD-9465,-1,Outlier (Noise),N/A (Outlier),CSD-9465,2026-03-25T09:46:21.133+0000,0 days 09:54:59.406000
+CSD-9464,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9464,2026-03-25T00:51:54.963+0000,0 days 08:29:31.455000
+CSD-9462,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9462,2026-03-24T10:55:44.962+0000,8 days 00:16:14.022000
+CSD-9457,-1,Outlier (Noise),N/A (Outlier),CSD-9457,2026-03-23T01:14:55.751+0000,0 days 10:19:09.021000
+CSD-9455,-1,Outlier (Noise),N/A (Outlier),CSD-9455,2026-03-20T12:34:05.280+0000,0 days 01:36:59.763000
+CSD-9452,7,API Rate Limiting,External API/System Issue,CSD-9452,2026-03-20T10:32:03.009+0000,0 days 00:15:43.157000
+CSD-9450,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9450,2026-03-19T18:16:56.032+0000,0 days 19:47:42.805000
+CSD-9449,-1,Outlier (Noise),N/A (Outlier),CSD-9449,2026-03-19T16:01:04.589+0000,6 days 04:34:54.712000
+CSD-9448,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9448,2026-03-19T09:44:08.819+0000,0 days 00:01:12.068000
+CSD-9447,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9447,2026-03-19T08:59:31.903+0000,0 days 00:39:20.238000
+CSD-9445,-1,Outlier (Noise),N/A (Outlier),CSD-9445,2026-03-18T17:47:20.705+0000,0 days 21:46:00.519000
+CSD-9441,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9441,2026-03-17T17:16:36.553+0000,0 days 02:18:02.158000
+CSD-9439,-1,Outlier (Noise),N/A (Outlier),CSD-9439,2026-03-17T05:42:05.476+0000,0 days 03:49:15.605000
+CSD-9437,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9437,2026-03-16T14:40:20.915+0000,14 days 01:18:52.502000
+CSD-9436,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9436,2026-03-16T12:07:32.778+0000,0 days 00:28:38.938000
+CSD-9435,7,API Rate Limiting,External API/System Issue,CSD-9435,2026-03-14T08:15:44.002+0000,3 days 01:30:20.142000
+CSD-9434,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9434,2026-03-13T20:17:41.458+0000,2 days 14:00:27.881000
+CSD-9433,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9433,2026-03-13T09:01:21.864+0000,3 days 06:53:40.645000
+CSD-9431,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9431,2026-03-12T19:20:54.972+0000,5 days 23:55:55.755000
+CSD-9428,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-9428,2026-03-12T16:08:21.207+0000,0 days 00:33:42.111000
+CSD-9426,8,Template Import Errors,Internal Platform/Connector Bug,CSD-9426,2026-03-12T10:30:35.370+0000,0 days 05:54:41.801000
+CSD-9422,-1,Outlier (Noise),N/A (Outlier),CSD-9422,2026-03-10T21:41:45.964+0000,7 days 21:49:24.880000
+CSD-9418,-1,Outlier (Noise),N/A (Outlier),CSD-9418,2026-03-09T23:11:27.110+0000,0 days 11:16:15.963000
+CSD-9417,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9417,2026-03-09T15:13:27.975+0000,0 days 00:12:54.332000
+CSD-9416,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9416,2026-03-09T12:46:55.594+0000,3 days 01:02:53.698000
+CSD-9415,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9415,2026-03-09T05:36:48.064+0000,0 days 04:52:05.251000
+CSD-9414,-1,Outlier (Noise),N/A (Outlier),CSD-9414,2026-03-06T15:10:29.371+0000,0 days 00:13:27.594000
+CSD-9413,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9413,2026-03-06T08:24:54.257+0000,11 days 04:22:47.654000
+CSD-9411,7,API Rate Limiting,External API/System Issue,CSD-9411,2026-03-06T07:46:10.560+0000,0 days 01:43:56.487000
+CSD-9410,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9410,2026-03-05T21:29:47.274+0000,0 days 12:10:07.611000
+CSD-9409,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9409,2026-03-05T21:28:17.143+0000,0 days 12:25:16.468000
+CSD-9406,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9406,2026-03-04T19:41:07.262+0000,0 days 01:40:58.611000
+CSD-9405,-1,Outlier (Noise),N/A (Outlier),CSD-9405,2026-03-04T18:25:51.642+0000,0 days 21:04:33.425000
+CSD-9401,-1,Outlier (Noise),N/A (Outlier),CSD-9401,2026-03-03T15:41:09.705+0000,9 days 00:58:49.327000
+CSD-9400,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9400,2026-03-02T16:08:14.138+0000,0 days 00:00:15.430000
+CSD-9398,-1,Outlier (Noise),N/A (Outlier),CSD-9398,2026-03-02T13:03:20.815+0000,0 days 03:38:16.591000
+CSD-9395,-1,Outlier (Noise),N/A (Outlier),CSD-9395,2026-03-02T11:00:05.784+0000,0 days 02:00:51.902000
+CSD-9393,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-9393,2026-03-02T08:16:42.497+0000,0 days 01:10:41.419000
+CSD-9392,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9392,2026-03-01T05:59:01.619+0000,10 days 04:15:13.949000
+CSD-9388,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9388,2026-02-27T10:27:23.771+0000,0 days 01:50:30.782000
+CSD-9384,-1,Outlier (Noise),N/A (Outlier),CSD-9384,2026-02-26T10:20:31.595+0000,0 days 01:29:17.593000
+CSD-9383,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9383,2026-02-26T09:30:59.139+0000,0 days 00:41:53.462000
+CSD-9382,-1,Outlier (Noise),N/A (Outlier),CSD-9382,2026-02-26T07:34:04.604+0000,0 days 02:31:06.112000
+CSD-9381,-1,Outlier (Noise),N/A (Outlier),CSD-9381,2026-02-25T23:15:24.714+0000,5 days 14:25:12.208000
+CSD-9380,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9380,2026-02-25T15:50:30.770+0000,7 days 05:35:01.557000
+CSD-9379,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9379,2026-02-25T12:54:55.542+0000,0 days 00:58:57.447000
+CSD-9377,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9377,2026-02-25T10:05:46.930+0000,0 days 00:45:30.524000
+CSD-9376,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9376,2026-02-25T09:17:38.905+0000,0 days 00:49:53.594000
+CSD-9375,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9375,2026-02-24T16:03:23.935+0000,0 days 22:12:34.419000
+CSD-9373,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9373,2026-02-24T15:14:57.080+0000,0 days 23:56:16.071000
+CSD-9372,9,IP Whitelisting Issues,Infrastructure/Security,CSD-9372,2026-02-24T12:12:09.988+0000,0 days 00:12:36.628000
+CSD-9371,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9371,2026-02-23T15:13:48.248+0000,0 days 02:50:55.273000
+CSD-9370,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9370,2026-02-23T14:41:21.461+0000,0 days 02:13:14.891000
+CSD-9366,12,Production Patching Issues,Infrastructure/Security,CSD-9366,2026-02-22T17:25:23.223+0000,0 days 16:22:36.804000
+CSD-9362,-1,Outlier (Noise),N/A (Outlier),CSD-9362,2026-02-20T02:04:24.949+0000,0 days 07:13:12.153000
+CSD-9359,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9359,2026-02-19T15:49:18.597+0000,6 days 03:45:14.963000
+CSD-9356,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9356,2026-02-18T14:05:17.103+0000,0 days 03:27:46.111000
+CSD-9355,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-9355,2026-02-18T14:02:48.770+0000,0 days 06:34:01.677000
+CSD-9353,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9353,2026-02-18T12:39:45.714+0000,0 days 01:56:55.797000
+CSD-9351,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9351,2026-02-18T12:07:19.041+0000,0 days 00:18:23.837000
+CSD-9350,-1,Outlier (Noise),N/A (Outlier),CSD-9350,2026-02-18T10:00:04.455+0000,0 days 00:24:08.792000
+CSD-9347,-1,Outlier (Noise),N/A (Outlier),CSD-9347,2026-02-17T15:38:28.913+0000,8 days 20:06:23.583000
+CSD-9346,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9346,2026-02-17T10:20:22.950+0000,1 days 02:18:57.085000
+CSD-9345,-1,Outlier (Noise),N/A (Outlier),CSD-9345,2026-02-17T10:11:37.792+0000,0 days 03:47:33.792000
+CSD-9343,-1,Outlier (Noise),N/A (Outlier),CSD-9343,2026-02-16T15:56:45.984+0000,1 days 22:32:48.459000
+CSD-9342,-1,Outlier (Noise),N/A (Outlier),CSD-9342,2026-02-16T14:09:27.433+0000,15 days 20:33:26.419000
+CSD-9340,-1,Outlier (Noise),N/A (Outlier),CSD-9340,2026-02-14T19:09:23.918+0000,1 days 15:28:55.118000
+CSD-9336,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9336,2026-02-13T12:09:16.126+0000,5 days 23:16:32.349000
+CSD-9334,-1,Outlier (Noise),N/A (Outlier),CSD-9334,2026-02-12T17:16:26.508+0000,0 days 04:09:02.948000
+CSD-9333,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9333,2026-02-12T15:09:52.316+0000,1 days 01:56:02.469000
+CSD-9332,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9332,2026-02-11T15:08:21.839+0000,0 days 01:36:27.226000
+CSD-9331,-1,Outlier (Noise),N/A (Outlier),CSD-9331,2026-02-11T13:40:35.654+0000,0 days 01:36:22.546000
+CSD-9330,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9330,2026-02-11T09:31:00.150+0000,0 days 00:15:30.285000
+CSD-9329,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9329,2026-02-11T03:18:41.748+0000,1 days 06:27:38.528000
+CSD-9328,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9328,2026-02-10T23:05:03.109+0000,0 days 10:18:58.641000
+CSD-9327,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9327,2026-02-10T22:51:01.218+0000,0 days 11:28:36.590000
+CSD-9324,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9324,2026-02-10T05:59:23.822+0000,0 days 03:33:45.654000
+CSD-9322,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9322,2026-02-09T12:21:55.371+0000,0 days 00:31:32.500000
+CSD-9321,-1,Outlier (Noise),N/A (Outlier),CSD-9321,2026-02-09T11:09:25.672+0000,21 days 22:35:29.392000
+CSD-9318,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9318,2026-02-06T17:37:19.673+0000,0 days 02:05:10.031000
+CSD-9317,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9317,2026-02-06T17:24:11.437+0000,6 days 23:41:24.225000
+CSD-9316,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9316,2026-02-06T16:58:20.360+0000,7 days 00:06:49.001000
+CSD-9314,-1,Outlier (Noise),N/A (Outlier),CSD-9314,2026-02-06T02:32:43.777+0000,0 days 07:47:16.752000
+CSD-9312,-1,Outlier (Noise),N/A (Outlier),CSD-9312,2026-02-05T14:53:21.575+0000,0 days 00:17:58.169000
+CSD-9310,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9310,2026-02-04T20:36:52.286+0000,0 days 00:46:51.207000
+CSD-9309,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9309,2026-02-04T19:46:33.328+0000,0 days 00:36:48.240000
+CSD-9308,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9308,2026-02-04T18:40:19.220+0000,0 days 17:40:28.709000
+CSD-9307,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9307,2026-02-04T16:34:37.588+0000,5 days 02:27:13.575000
+CSD-9303,7,API Rate Limiting,External API/System Issue,CSD-9303,2026-02-04T10:17:49.107+0000,0 days 01:23:56.966000
+CSD-9302,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9302,2026-02-04T09:58:31.717+0000,27 days 00:02:38.873000
+CSD-9300,11,SSL Certificate Expiration,Infrastructure/Security,CSD-9300,2026-02-03T18:21:26.467+0000,0 days 00:57:04.089000
+CSD-9298,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9298,2026-02-03T13:03:14.350+0000,3 days 00:57:21.335000
+CSD-9297,-1,Outlier (Noise),N/A (Outlier),CSD-9297,2026-02-03T07:00:56.193+0000,21 days 02:39:57.589000
+CSD-9294,-1,Outlier (Noise),N/A (Outlier),CSD-9294,2026-02-02T16:02:45.413+0000,0 days 01:37:40.541000
+CSD-9293,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9293,2026-02-02T12:59:15.312+0000,0 days 00:00:16.507000
+CSD-9292,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9292,2026-02-02T12:10:43.432+0000,3 days 04:45:13.347000
+CSD-9291,-1,Outlier (Noise),N/A (Outlier),CSD-9291,2026-02-02T03:59:42.127+0000,7 days 09:48:55.575000
+CSD-9290,-1,Outlier (Noise),N/A (Outlier),CSD-9290,2026-02-01T11:59:47.064+0000,1 days 21:54:27.415000
+CSD-9288,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9288,2026-01-30T15:04:14.434+0000,27 days 04:22:34.171000
+CSD-9284,-1,Outlier (Noise),N/A (Outlier),CSD-9284,2026-01-30T09:11:28.844+0000,0 days 03:02:18.382000
+CSD-9281,-1,Outlier (Noise),N/A (Outlier),CSD-9281,2026-01-29T18:47:02.309+0000,0 days 19:32:15.870000
+CSD-9280,11,SSL Certificate Expiration,Infrastructure/Security,CSD-9280,2026-01-29T15:05:43.128+0000,0 days 00:40:49.922000
+CSD-9278,7,API Rate Limiting,External API/System Issue,CSD-9278,2026-01-29T03:27:00.788+0000,6 days 07:19:22.716000
+CSD-9277,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9277,2026-01-28T16:15:31.175+0000,0 days 00:01:55.023000
+CSD-9276,-1,Outlier (Noise),N/A (Outlier),CSD-9276,2026-01-28T14:19:39.182+0000,0 days 06:02:44.251000
+CSD-9272,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9272,2026-01-28T10:42:31.536+0000,0 days 00:20:21.605000
+CSD-9271,-1,Outlier (Noise),N/A (Outlier),CSD-9271,2026-01-28T00:08:58.113+0000,7 days 14:45:49.114000
+CSD-9270,-1,Outlier (Noise),N/A (Outlier),CSD-9270,2026-01-27T22:49:38.824+0000,0 days 10:49:00.528000
+CSD-9267,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9267,2026-01-27T16:12:15.387+0000,28 days 19:11:09.370000
+CSD-9266,8,Template Import Errors,Internal Platform/Connector Bug,CSD-9266,2026-01-27T14:50:31.892+0000,2 days 00:40:42.512000
+CSD-9264,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9264,2026-01-27T13:26:42.067+0000,17 days 01:11:16.851000
+CSD-9263,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-9263,2026-01-27T03:45:55.646+0000,0 days 04:32:38.711000
+CSD-9261,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9261,2026-01-26T14:41:40.996+0000,0 days 00:00:17.399000
+CSD-9259,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9259,2026-01-26T12:27:33.621+0000,3 days 02:38:18.371000
+CSD-9258,-1,Outlier (Noise),N/A (Outlier),CSD-9258,2026-01-26T12:13:16.799+0000,1 days 20:42:22.485000
+CSD-9257,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9257,2026-01-26T09:45:21.312+0000,1 days 06:20:59.753000
+CSD-9256,-1,Outlier (Noise),N/A (Outlier),CSD-9256,2026-01-26T07:25:34.293+0000,1 days 00:32:55.620000
+CSD-9255,-1,Outlier (Noise),N/A (Outlier),CSD-9255,2026-01-26T03:25:45.992+0000,0 days 07:46:44.594000
+CSD-9254,11,SSL Certificate Expiration,Infrastructure/Security,CSD-9254,2026-01-23T17:23:26.961+0000,0 days 00:15:38.708000
+CSD-9253,-1,Outlier (Noise),N/A (Outlier),CSD-9253,2026-01-23T11:54:37.904+0000,0 days 02:15:31.142000
+CSD-9252,-1,Outlier (Noise),N/A (Outlier),CSD-9252,2026-01-23T11:49:44.047+0000,0 days 00:59:16.766000
+CSD-9250,-1,Outlier (Noise),N/A (Outlier),CSD-9250,2026-01-23T05:28:48.871+0000,0 days 04:38:51.787000
+CSD-9249,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9249,2026-01-22T17:42:43.054+0000,6 days 20:57:35.547000
+CSD-9247,-1,Outlier (Noise),N/A (Outlier),CSD-9247,2026-01-22T07:43:07.128+0000,0 days 00:31:26.749000
+CSD-9246,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9246,2026-01-22T03:08:14.986+0000,0 days 06:38:10.621000
+CSD-9245,-1,Outlier (Noise),N/A (Outlier),CSD-9245,2026-01-22T02:15:33.515+0000,0 days 12:18:04.540000
+CSD-9244,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9244,2026-01-21T20:49:57.691+0000,14 days 19:11:19.339000
+CSD-9243,-1,Outlier (Noise),N/A (Outlier),CSD-9243,2026-01-21T16:56:49.142+0000,2 days 00:32:12.109000
+CSD-9240,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9240,2026-01-21T14:12:19.833+0000,2 days 02:10:23.157000
+CSD-9238,-1,Outlier (Noise),N/A (Outlier),CSD-9238,2026-01-21T10:19:58.599+0000,0 days 00:21:50.295000
+CSD-9235,-1,Outlier (Noise),N/A (Outlier),CSD-9235,2026-01-20T10:45:53.344+0000,0 days 01:11:31.073000
+CSD-9234,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9234,2026-01-20T09:42:14.107+0000,0 days 01:29:34.728000
+CSD-9233,7,API Rate Limiting,External API/System Issue,CSD-9233,2026-01-20T03:43:35.915+0000,0 days 06:48:58.627000
+CSD-9232,-1,Outlier (Noise),N/A (Outlier),CSD-9232,2026-01-19T17:35:13.704+0000,0 days 00:00:14.695000
+CSD-9230,-1,Outlier (Noise),N/A (Outlier),CSD-9230,2026-01-19T15:51:15.231+0000,0 days 02:04:26.917000
+CSD-9228,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-9228,2026-01-19T14:10:11.603+0000,7 days 02:29:42.739000
+CSD-9227,-1,Outlier (Noise),N/A (Outlier),CSD-9227,2026-01-19T13:38:45.907+0000,1 days 01:12:59.948000
+CSD-9226,-1,Outlier (Noise),N/A (Outlier),CSD-9226,2026-01-19T07:11:43.193+0000,1 days 05:43:44.077000
+CSD-9225,-1,Outlier (Noise),N/A (Outlier),CSD-9225,2026-01-19T04:00:42.282+0000,14 days 06:29:27.185000
+CSD-9222,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-9222,2026-01-15T17:40:26.586+0000,0 days 00:34:53.302000
+CSD-9221,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9221,2026-01-15T16:29:14.003+0000,1 days 01:53:37.336000
+CSD-9220,-1,Outlier (Noise),N/A (Outlier),CSD-9220,2026-01-15T14:31:20.058+0000,0 days 01:47:36.442000
+CSD-9219,9,IP Whitelisting Issues,Infrastructure/Security,CSD-9219,2026-01-15T11:57:07.587+0000,0 days 00:56:23.253000
+CSD-9218,-1,Outlier (Noise),N/A (Outlier),CSD-9218,2026-01-14T17:53:44.638+0000,39 days 21:41:44.593000
+CSD-9217,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9217,2026-01-14T16:41:16.799+0000,0 days 04:06:40.068000
+CSD-9215,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9215,2026-01-14T16:25:07.056+0000,1 days 21:59:01.102000
+CSD-9212,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-9212,2026-01-14T12:22:37.491+0000,0 days 00:34:54.086000
+CSD-9211,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9211,2026-01-14T10:31:07.910+0000,0 days 03:33:05.609000
+CSD-9210,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9210,2026-01-13T19:05:23.127+0000,5 days 19:03:26.214000
+CSD-9209,-1,Outlier (Noise),N/A (Outlier),CSD-9209,2026-01-13T16:58:33.431+0000,0 days 00:45:43.015000
+CSD-9208,-1,Outlier (Noise),N/A (Outlier),CSD-9208,2026-01-13T16:53:42.630+0000,0 days 22:17:57.948000
+CSD-9205,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9205,2026-01-13T14:51:43.443+0000,3 days 00:11:13.495000
+CSD-9204,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-9204,2026-01-13T10:59:38.684+0000,0 days 03:17:21.064000
+CSD-9203,-1,Outlier (Noise),N/A (Outlier),CSD-9203,2026-01-13T04:16:09.314+0000,24 days 05:04:17.361000
+CSD-9202,-1,Outlier (Noise),N/A (Outlier),CSD-9202,2026-01-12T21:15:34.176+0000,3 days 16:59:37.230000
+CSD-9201,-1,Outlier (Noise),N/A (Outlier),CSD-9201,2026-01-12T20:55:10.015+0000,1 days 00:38:18.986000
+CSD-9200,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9200,2026-01-12T15:35:39.466+0000,0 days 00:43:25.621000
+CSD-9199,-1,Outlier (Noise),N/A (Outlier),CSD-9199,2026-01-12T15:05:30.148+0000,0 days 00:32:45.341000
+CSD-9198,10,Custom Scripting Issues,Custom Scripting Failure,CSD-9198,2026-01-12T14:32:14.995+0000,0 days 00:59:26.565000
+CSD-9196,-1,Outlier (Noise),N/A (Outlier),CSD-9196,2026-01-12T09:52:05.710+0000,8 days 23:56:25.447000
+CSD-9195,-1,Outlier (Noise),N/A (Outlier),CSD-9195,2026-01-12T00:35:35.002+0000,0 days 00:30:45.434000
+CSD-9194,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-9194,2026-01-11T23:09:56.795+0000,0 days 10:45:37.383000
+CSD-9193,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9193,2026-01-10T04:21:19.834+0000,4 days 13:53:39.419000
+CSD-9191,-1,Outlier (Noise),N/A (Outlier),CSD-9191,2026-01-09T17:41:42.584+0000,0 days 02:10:58.970000
+CSD-9190,-1,Outlier (Noise),N/A (Outlier),CSD-9190,2026-01-09T15:34:30.879+0000,10 days 05:58:40.499000
+CSD-9187,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-9187,2026-01-09T10:10:51.962+0000,0 days 00:16:44.462000
+CSD-9184,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9184,2026-01-08T16:27:13.750+0000,0 days 01:27:37.238000
+CSD-9183,7,API Rate Limiting,External API/System Issue,CSD-9183,2026-01-08T15:54:32.280+0000,0 days 01:48:07.930000
+CSD-9182,-1,Outlier (Noise),N/A (Outlier),CSD-9182,2026-01-08T15:31:50.181+0000,11 days 05:31:39.643000
+CSD-9181,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9181,2026-01-08T14:56:39.068+0000,4 days 02:53:08.629000
+CSD-9179,-1,Outlier (Noise),N/A (Outlier),CSD-9179,2026-01-08T10:38:20.963+0000,0 days 02:13:46.237000
+CSD-9178,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9178,2026-01-07T23:53:16.192+0000,8 days 14:41:32.663000
+CSD-9177,-1,Outlier (Noise),N/A (Outlier),CSD-9177,2026-01-07T22:43:15.419+0000,0 days 15:11:53.423000
+CSD-9176,-1,Outlier (Noise),N/A (Outlier),CSD-9176,2026-01-07T16:43:19.193+0000,0 days 00:09:39.485000
+CSD-9175,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9175,2026-01-06T17:13:12.484+0000,27 days 20:49:26.194000
+CSD-9174,-1,Outlier (Noise),N/A (Outlier),CSD-9174,2026-01-06T13:58:42.154+0000,0 days 00:13:20.643000
+CSD-9173,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9173,2026-01-06T12:57:11.946+0000,1 days 04:26:03.925000
+CSD-9172,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9172,2026-01-06T10:58:10.480+0000,28 days 22:55:15.574000
+CSD-9169,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9169,2026-01-05T10:33:55.748+0000,0 days 00:01:42.047000
+CSD-9165,-1,Outlier (Noise),N/A (Outlier),CSD-9165,2026-01-02T11:50:20.034+0000,0 days 01:49:10.134000
+CSD-9164,-1,Outlier (Noise),N/A (Outlier),CSD-9164,2025-12-31T16:48:53.205+0000,4 days 21:52:36.391000
+CSD-9163,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9163,2025-12-31T13:00:08.029+0000,0 days 01:01:51.793000
+CSD-9161,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9161,2025-12-30T11:27:36.931+0000,0 days 04:02:51.003000
+CSD-9160,-1,Outlier (Noise),N/A (Outlier),CSD-9160,2025-12-29T15:03:42.783+0000,20 days 23:05:47.785000
+CSD-9159,12,Production Patching Issues,Infrastructure/Security,CSD-9159,2025-12-29T14:58:42.683+0000,0 days 00:23:01.320000
+CSD-9158,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9158,2025-12-29T09:57:04.791+0000,0 days 00:36:19.235000
+CSD-9157,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9157,2025-12-26T08:57:56.215+0000,3 days 00:26:20.806000
+CSD-9156,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9156,2025-12-23T16:56:35.964+0000,0 days 00:28:48.599000
+CSD-9155,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9155,2025-12-23T15:41:42.408+0000,0 days 00:19:57.706000
+CSD-9154,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9154,2025-12-23T15:36:37.403+0000,0 days 04:29:56.269000
+CSD-9153,-1,Outlier (Noise),N/A (Outlier),CSD-9153,2025-12-23T13:35:54.819+0000,0 days 00:49:56.442000
+CSD-9152,-1,Outlier (Noise),N/A (Outlier),CSD-9152,2025-12-22T14:44:26.431+0000,0 days 00:55:45.620000
+CSD-9151,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9151,2025-12-22T09:33:46.264+0000,49 days 04:24:51.543000
+CSD-9150,-1,Outlier (Noise),N/A (Outlier),CSD-9150,2025-12-22T08:29:59.487+0000,0 days 00:51:44.156000
+CSD-9148,-1,Outlier (Noise),N/A (Outlier),CSD-9148,2025-12-19T16:52:23.458+0000,0 days 03:17:12.012000
+CSD-9145,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9145,2025-12-19T11:04:33.296+0000,0 days 02:28:36.011000
+CSD-9143,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9143,2025-12-18T15:09:44.029+0000,76 days 21:50:02.708000
+CSD-9142,-1,Outlier (Noise),N/A (Outlier),CSD-9142,2025-12-18T14:13:38.380+0000,0 days 00:23:50.718000
+CSD-9140,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9140,2025-12-18T13:07:42.682+0000,0 days 00:43:30.962000
+CSD-9139,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9139,2025-12-18T10:28:24.197+0000,1 days 06:32:58.722000
+CSD-9138,-1,Outlier (Noise),N/A (Outlier),CSD-9138,2025-12-18T10:28:04.148+0000,0 days 01:14:04.136000
+CSD-9136,-1,Outlier (Noise),N/A (Outlier),CSD-9136,2025-12-17T16:26:55.928+0000,1 days 22:45:23.404000
+CSD-9135,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9135,2025-12-17T14:08:24.814+0000,0 days 21:16:39.264000
+CSD-9134,-1,Outlier (Noise),N/A (Outlier),CSD-9134,2025-12-17T13:00:00.651+0000,50 days 03:34:42.044000
+CSD-9132,-1,Outlier (Noise),N/A (Outlier),CSD-9132,2025-12-17T08:13:11.521+0000,5 days 01:08:56.931000
+CSD-9131,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9131,2025-12-17T06:45:08.149+0000,0 days 04:12:19.899000
+CSD-9125,-1,Outlier (Noise),N/A (Outlier),CSD-9125,2025-12-16T02:05:17.887+0000,0 days 07:34:41.616000
+CSD-9123,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9123,2025-12-15T14:23:03.297+0000,2 days 05:47:25.586000
+CSD-9122,-1,Outlier (Noise),N/A (Outlier),CSD-9122,2025-12-13T08:19:50.778+0000,6 days 01:52:57.644000
+CSD-9121,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9121,2025-12-12T10:39:42.576+0000,0 days 00:18:39.964000
+CSD-9120,-1,Outlier (Noise),N/A (Outlier),CSD-9120,2025-12-12T09:17:47.227+0000,12 days 00:35:23.476000
+CSD-9119,10,Custom Scripting Issues,Custom Scripting Failure,CSD-9119,2025-12-12T08:46:18.122+0000,0 days 01:35:43.778000
+CSD-9115,-1,Outlier (Noise),N/A (Outlier),CSD-9115,2025-12-11T16:29:21.092+0000,4 days 01:02:12.402000
+CSD-9113,-1,Outlier (Noise),N/A (Outlier),CSD-9113,2025-12-11T13:21:23.429+0000,0 days 00:22:26.407000
+CSD-9112,-1,Outlier (Noise),N/A (Outlier),CSD-9112,2025-12-11T13:08:00.141+0000,0 days 00:02:30.836000
+CSD-9111,-1,Outlier (Noise),N/A (Outlier),CSD-9111,2025-12-11T05:59:38.264+0000,1 days 05:58:14.848000
+CSD-9109,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-9109,2025-12-10T18:48:51.272+0000,0 days 01:01:20.309000
+CSD-9107,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9107,2025-12-10T17:13:08.675+0000,6 days 01:28:47.367000
+CSD-9106,10,Custom Scripting Issues,Custom Scripting Failure,CSD-9106,2025-12-10T15:50:56.045+0000,0 days 00:19:49.522000
+CSD-9104,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-9104,2025-12-10T09:45:28.259+0000,0 days 01:30:35.651000
+CSD-9103,-1,Outlier (Noise),N/A (Outlier),CSD-9103,2025-12-09T10:45:17.537+0000,0 days 00:48:07.527000
+CSD-9100,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9100,2025-12-08T16:57:22.239+0000,0 days 01:06:41.425000
+CSD-9099,11,SSL Certificate Expiration,Infrastructure/Security,CSD-9099,2025-12-08T16:33:55.469+0000,0 days 00:00:16.187000
+CSD-9098,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9098,2025-12-08T16:09:43.340+0000,0 days 01:33:10.244000
+CSD-9096,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9096,2025-12-08T11:58:22.206+0000,3 days 01:38:38.209000
+CSD-9095,11,SSL Certificate Expiration,Infrastructure/Security,CSD-9095,2025-12-08T11:54:02.601+0000,1 days 00:36:36.279000
+CSD-9094,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9094,2025-12-08T11:39:42.683+0000,78 days 03:11:47.094000
+CSD-9089,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9089,2025-12-05T15:39:42.387+0000,10 days 00:16:51.236000
+CSD-9088,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9088,2025-12-05T14:53:23.676+0000,2 days 18:45:19.450000
+CSD-9087,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9087,2025-12-05T06:41:07.216+0000,0 days 03:51:09.764000
+CSD-9084,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9084,2025-12-04T15:58:32.307+0000,5 days 18:55:18.869000
+CSD-9081,-1,Outlier (Noise),N/A (Outlier),CSD-9081,2025-12-03T11:27:43.726+0000,0 days 01:30:36.037000
+CSD-9079,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9079,2025-12-02T14:19:04.087+0000,7 days 01:51:25.472000
+CSD-9078,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9078,2025-12-02T08:13:02.128+0000,1 days 05:28:11.994000
+CSD-9077,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-9077,2025-12-01T16:27:43.233+0000,0 days 01:01:57.714000
+CSD-9074,-1,Outlier (Noise),N/A (Outlier),CSD-9074,2025-12-01T09:45:10.607+0000,0 days 00:20:40.655000
+CSD-9073,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9073,2025-12-01T03:50:50.193+0000,1 days 09:42:01.527000
+CSD-9071,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9071,2025-11-30T01:43:43.572+0000,1 days 08:13:57.760000
+CSD-9070,-1,Outlier (Noise),N/A (Outlier),CSD-9070,2025-11-28T15:55:58.689+0000,0 days 00:00:25.494000
+CSD-9067,-1,Outlier (Noise),N/A (Outlier),CSD-9067,2025-11-28T10:35:42.389+0000,0 days 00:50:49.588000
+CSD-9066,-1,Outlier (Noise),N/A (Outlier),CSD-9066,2025-11-28T10:11:28.616+0000,0 days 06:30:46.056000
+CSD-9065,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9065,2025-11-28T04:28:11.419+0000,0 days 04:55:37.014000
+CSD-9064,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9064,2025-11-28T02:50:06.018+0000,0 days 06:17:46.968000
+CSD-9063,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9063,2025-11-27T15:55:40.185+0000,7 days 00:16:08.432000
+CSD-9062,7,API Rate Limiting,External API/System Issue,CSD-9062,2025-11-27T13:35:54.373+0000,0 days 03:16:45.129000
+CSD-9060,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9060,2025-11-27T11:46:11.046+0000,0 days 04:56:14.269000
+CSD-9059,9,IP Whitelisting Issues,Infrastructure/Security,CSD-9059,2025-11-27T05:50:35.247+0000,0 days 04:13:13.124000
+CSD-9058,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9058,2025-11-26T19:47:12.699+0000,20 days 01:25:25.683000
+CSD-9057,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9057,2025-11-26T18:53:59.329+0000,0 days 19:30:28.903000
+CSD-9056,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9056,2025-11-26T13:22:35.698+0000,2 days 01:59:43.304000
+CSD-9054,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9054,2025-11-26T10:45:03.795+0000,0 days 23:29:43.749000
+CSD-9053,3,FTP File Processing,Internal Platform/Connector Bug,CSD-9053,2025-11-25T13:41:46.298+0000,1 days 21:30:12.649000
+CSD-9051,-1,Outlier (Noise),N/A (Outlier),CSD-9051,2025-11-25T11:22:27.934+0000,72 days 03:45:41.329000
+CSD-9049,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-9049,2025-11-25T02:20:50.495+0000,2 days 07:01:54.961000
+CSD-9048,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-9048,2025-11-25T00:03:11.956+0000,0 days 09:54:35.990000
+CSD-9044,8,Template Import Errors,Internal Platform/Connector Bug,CSD-9044,2025-11-24T15:31:21.577+0000,8 days 23:42:28.642000
+CSD-9042,-1,Outlier (Noise),N/A (Outlier),CSD-9042,2025-11-24T14:12:29.406+0000,0 days 01:58:33.560000
+CSD-9041,8,Template Import Errors,Internal Platform/Connector Bug,CSD-9041,2025-11-24T13:49:11.197+0000,0 days 01:39:59.844000
+CSD-9040,7,API Rate Limiting,External API/System Issue,CSD-9040,2025-11-24T12:04:00.914+0000,0 days 04:46:26.835000
+CSD-9039,-1,Outlier (Noise),N/A (Outlier),CSD-9039,2025-11-24T01:01:23.990+0000,0 days 00:36:17.149000
+CSD-9038,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9038,2025-11-22T05:41:43.553+0000,2 days 10:06:13.036000
+CSD-9037,10,Custom Scripting Issues,Custom Scripting Failure,CSD-9037,2025-11-21T22:58:24.251+0000,2 days 10:27:48.204000
+CSD-9035,-1,Outlier (Noise),N/A (Outlier),CSD-9035,2025-11-21T18:06:28.401+0000,2 days 20:33:24.620000
+CSD-9033,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-9033,2025-11-21T14:04:52.994+0000,0 days 04:38:24.929000
+CSD-9032,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-9032,2025-11-21T11:12:26.377+0000,0 days 00:23:49.448000
+CSD-9031,8,Template Import Errors,Internal Platform/Connector Bug,CSD-9031,2025-11-21T08:27:41.049+0000,0 days 02:05:17.068000
+CSD-9030,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9030,2025-11-21T06:28:01.799+0000,0 days 04:09:26.016000
+CSD-9029,7,API Rate Limiting,External API/System Issue,CSD-9029,2025-11-21T05:03:45.218+0000,0 days 08:40:18.550000
+CSD-9028,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9028,2025-11-21T01:50:18.017+0000,0 days 08:20:46.981000
+CSD-9027,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9027,2025-11-20T23:12:39.226+0000,0 days 12:48:30.928000
+CSD-9026,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9026,2025-11-20T21:45:42.053+0000,0 days 00:17:25.771000
+CSD-9025,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9025,2025-11-20T18:38:37.100+0000,0 days 00:35:54.804000
+CSD-9024,7,API Rate Limiting,External API/System Issue,CSD-9024,2025-11-20T17:32:03.311+0000,0 days 21:03:34.711000
+CSD-9019,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-9019,2025-11-20T15:17:14.554+0000,0 days 00:36:29.376000
+CSD-9017,-1,Outlier (Noise),N/A (Outlier),CSD-9017,2025-11-20T13:21:43.156+0000,0 days 04:29:42.537000
+CSD-9009,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9009,2025-11-20T11:18:43.536+0000,0 days 00:24:55.333000
+CSD-9007,7,API Rate Limiting,External API/System Issue,CSD-9007,2025-11-20T03:55:45.354+0000,0 days 05:37:00.801000
+CSD-9006,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9006,2025-11-19T18:31:03.661+0000,0 days 00:56:58.668000
+CSD-9005,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9005,2025-11-19T18:11:22.412+0000,0 days 01:14:14.283000
+CSD-9003,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9003,2025-11-19T11:03:39.252+0000,75 days 04:52:37.780000
+CSD-9002,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-9002,2025-11-19T10:26:30.580+0000,5 days 01:17:44.161000
+CSD-9001,10,Custom Scripting Issues,Custom Scripting Failure,CSD-9001,2025-11-19T09:26:46.789+0000,0 days 00:09:45.856000
+CSD-9000,0,Invalid API Parameters,Integration Design/Logic Error,CSD-9000,2025-11-19T09:20:43.150+0000,0 days 05:30:11.384000
+CSD-8999,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8999,2025-11-19T01:48:42.626+0000,0 days 07:32:34.959000
+CSD-8997,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8997,2025-11-18T17:25:03.372+0000,64 days 22:30:00.247000
+CSD-8996,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8996,2025-11-18T16:15:03.429+0000,8 days 18:53:20.934000
+CSD-8994,-1,Outlier (Noise),N/A (Outlier),CSD-8994,2025-11-18T13:40:38.085+0000,0 days 03:26:43.115000
+CSD-8993,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8993,2025-11-18T11:17:53.613+0000,0 days 00:07:29.175000
+CSD-8992,-1,Outlier (Noise),N/A (Outlier),CSD-8992,2025-11-18T04:32:18.268+0000,0 days 05:36:36.339000
+CSD-8991,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8991,2025-11-18T03:53:43.010+0000,0 days 05:45:15.004000
+CSD-8987,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8987,2025-11-14T23:44:35.681+0000,2 days 09:43:32.919000
+CSD-8986,-1,Outlier (Noise),N/A (Outlier),CSD-8986,2025-11-14T15:10:42.007+0000,3 days 00:30:01.830000
+CSD-8985,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8985,2025-11-14T14:55:42.555+0000,17 days 02:38:22.372000
+CSD-8984,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8984,2025-11-14T14:47:42.063+0000,3 days 05:40:33.389000
+CSD-8983,-1,Outlier (Noise),N/A (Outlier),CSD-8983,2025-11-13T18:07:15.996+0000,0 days 02:23:00.785000
+CSD-8982,-1,Outlier (Noise),N/A (Outlier),CSD-8982,2025-11-13T17:45:42.787+0000,20 days 20:28:14.438000
+CSD-8981,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8981,2025-11-13T17:42:42.610+0000,5 days 20:29:49.485000
+CSD-8980,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8980,2025-11-13T16:32:42.066+0000,0 days 00:51:09.100000
+CSD-8979,-1,Outlier (Noise),N/A (Outlier),CSD-8979,2025-11-13T14:32:32.645+0000,12 days 01:27:31.334000
+CSD-8977,-1,Outlier (Noise),N/A (Outlier),CSD-8977,2025-11-12T21:11:42.100+0000,5 days 00:51:42.868000
+CSD-8976,-1,Outlier (Noise),N/A (Outlier),CSD-8976,2025-11-12T20:10:04.660+0000,75 days 20:11:40.487000
+CSD-8974,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8974,2025-11-12T16:26:42.167+0000,0 days 01:37:27.337000
+CSD-8973,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8973,2025-11-12T15:45:57.620+0000,0 days 00:49:36.573000
+CSD-8972,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8972,2025-11-12T15:38:56.805+0000,0 days 00:47:21.597000
+CSD-8971,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8971,2025-11-12T14:17:42.721+0000,0 days 03:02:33.764000
+CSD-8970,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8970,2025-11-11T16:32:11.860+0000,27 days 23:48:25.518000
+CSD-8966,-1,Outlier (Noise),N/A (Outlier),CSD-8966,2025-11-11T11:59:17.536+0000,0 days 07:53:30.546000
+CSD-8965,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8965,2025-11-11T10:43:43.956+0000,0 days 00:45:42.265000
+CSD-8964,-1,Outlier (Noise),N/A (Outlier),CSD-8964,2025-11-11T06:01:54.449+0000,7 days 06:48:59.968000
+CSD-8963,-1,Outlier (Noise),N/A (Outlier),CSD-8963,2025-11-11T04:38:10.317+0000,86 days 10:26:55.167000
+CSD-8962,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8962,2025-11-11T04:06:10.016+0000,24 days 10:47:12.253000
+CSD-8960,-1,Outlier (Noise),N/A (Outlier),CSD-8960,2025-11-10T16:21:01.093+0000,22 days 03:39:02.744000
+CSD-8959,-1,Outlier (Noise),N/A (Outlier),CSD-8959,2025-11-10T14:15:16.400+0000,0 days 01:49:33.194000
+CSD-8957,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8957,2025-11-10T13:39:19.755+0000,0 days 03:34:24.085000
+CSD-8956,-1,Outlier (Noise),N/A (Outlier),CSD-8956,2025-11-10T11:55:27.572+0000,0 days 02:30:12.307000
+CSD-8954,-1,Outlier (Noise),N/A (Outlier),CSD-8954,2025-11-07T17:32:26.476+0000,3 days 02:29:46.780000
+CSD-8950,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8950,2025-11-07T14:11:05.550+0000,0 days 03:02:19.011000
+CSD-8944,-1,Outlier (Noise),N/A (Outlier),CSD-8944,2025-11-06T22:32:16.620+0000,0 days 11:35:16.430000
+CSD-8943,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8943,2025-11-06T19:49:30.909+0000,1 days 01:08:57.536000
+CSD-8941,-1,Outlier (Noise),N/A (Outlier),CSD-8941,2025-11-06T15:09:06.782+0000,7 days 00:36:02.812000
+CSD-8938,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8938,2025-11-06T10:30:28.081+0000,4 days 07:44:40.222000
+CSD-8936,-1,Outlier (Noise),N/A (Outlier),CSD-8936,2025-11-05T13:07:07.556+0000,22 days 08:34:32.856000
+CSD-8933,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8933,2025-11-05T10:11:01.586+0000,92 days 04:53:27.067000
+CSD-8930,-1,Outlier (Noise),N/A (Outlier),CSD-8930,2025-11-05T07:53:28.088+0000,92 days 07:10:40.760000
+CSD-8929,-1,Outlier (Noise),N/A (Outlier),CSD-8929,2025-11-05T01:48:12.977+0000,0 days 10:16:02.232000
+CSD-8928,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8928,2025-11-04T15:57:30.748+0000,1 days 17:30:24.509000
+CSD-8926,-1,Outlier (Noise),N/A (Outlier),CSD-8926,2025-11-04T13:58:36.971+0000,0 days 22:44:35.459000
+CSD-8925,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8925,2025-11-04T13:41:33.456+0000,0 days 00:29:59.017000
+CSD-8923,-1,Outlier (Noise),N/A (Outlier),CSD-8923,2025-11-04T12:19:17.230+0000,0 days 01:02:11.683000
+CSD-8922,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8922,2025-11-04T11:37:37.884+0000,0 days 00:20:23.102000
+CSD-8921,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8921,2025-11-04T11:14:29.467+0000,2 days 04:44:17.193000
+CSD-8920,-1,Outlier (Noise),N/A (Outlier),CSD-8920,2025-11-04T10:53:25.172+0000,1 days 02:07:04.739000
+CSD-8918,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8918,2025-11-04T02:24:04.161+0000,0 days 07:51:08.526000
+CSD-8917,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8917,2025-11-03T17:35:24.763+0000,0 days 16:29:56.826000
+CSD-8915,-1,Outlier (Noise),N/A (Outlier),CSD-8915,2025-11-03T11:01:28.884+0000,0 days 01:22:20.603000
+CSD-8914,-1,Outlier (Noise),N/A (Outlier),CSD-8914,2025-11-03T02:38:48.880+0000,0 days 06:34:25.988000
+CSD-8909,7,API Rate Limiting,External API/System Issue,CSD-8909,2025-10-31T13:40:38.466+0000,0 days 01:24:59.212000
+CSD-8908,-1,Outlier (Noise),N/A (Outlier),CSD-8908,2025-10-31T10:53:28.269+0000,0 days 04:58:29.446000
+CSD-8907,-1,Outlier (Noise),N/A (Outlier),CSD-8907,2025-10-31T10:28:36.690+0000,0 days 02:12:55.569000
+CSD-8906,-1,Outlier (Noise),N/A (Outlier),CSD-8906,2025-10-31T09:27:16.213+0000,3 days 02:22:39.215000
+CSD-8903,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8903,2025-10-30T16:37:32.392+0000,0 days 01:52:58.130000
+CSD-8902,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8902,2025-10-30T15:10:28.770+0000,19 days 23:55:33.084000
+CSD-8901,-1,Outlier (Noise),N/A (Outlier),CSD-8901,2025-10-30T13:15:39.926+0000,0 days 01:23:05.770000
+CSD-8899,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8899,2025-10-30T12:03:32.217+0000,6 days 00:45:17.391000
+CSD-8898,-1,Outlier (Noise),N/A (Outlier),CSD-8898,2025-10-30T11:04:13.596+0000,0 days 00:00:55.557000
+CSD-8897,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8897,2025-10-30T11:02:58.399+0000,0 days 07:53:15.502000
+CSD-8896,8,Template Import Errors,Internal Platform/Connector Bug,CSD-8896,2025-10-29T23:54:15.689+0000,0 days 13:36:03.885000
+CSD-8894,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8894,2025-10-29T17:35:17.623+0000,0 days 01:21:38.942000
+CSD-8893,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8893,2025-10-29T13:57:29.424+0000,118 days 02:20:16.645000
+CSD-8892,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8892,2025-10-29T13:12:37.277+0000,1 days 05:06:33.952000
+CSD-8891,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8891,2025-10-29T11:26:31.668+0000,0 days 01:38:42.750000
+CSD-8890,-1,Outlier (Noise),N/A (Outlier),CSD-8890,2025-10-29T10:05:41.315+0000,1 days 08:54:21.471000
+CSD-8889,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8889,2025-10-29T04:02:41.638+0000,0 days 06:19:45.483000
+CSD-8888,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8888,2025-10-28T17:01:29.818+0000,0 days 23:37:26.750000
+CSD-8887,8,Template Import Errors,Internal Platform/Connector Bug,CSD-8887,2025-10-28T14:06:30.604+0000,0 days 01:49:08.145000
+CSD-8886,-1,Outlier (Noise),N/A (Outlier),CSD-8886,2025-10-28T11:59:31.171+0000,6 days 22:46:38.445000
+CSD-8885,-1,Outlier (Noise),N/A (Outlier),CSD-8885,2025-10-28T11:00:31.042+0000,8 days 03:36:33.325000
+CSD-8884,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8884,2025-10-28T09:26:38.747+0000,0 days 00:59:31.617000
+CSD-8883,-1,Outlier (Noise),N/A (Outlier),CSD-8883,2025-10-28T07:57:53.295+0000,8 days 02:55:07.918000
+CSD-8881,-1,Outlier (Noise),N/A (Outlier),CSD-8881,2025-10-27T20:59:59.092+0000,3 days 14:20:48.073000
+CSD-8879,-1,Outlier (Noise),N/A (Outlier),CSD-8879,2025-10-27T17:54:48.658+0000,8 days 16:05:23.674000
+CSD-8878,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8878,2025-10-27T14:49:46.139+0000,0 days 00:42:55.013000
+CSD-8877,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8877,2025-10-27T13:41:33.122+0000,25 days 02:06:30.503000
+CSD-8876,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8876,2025-10-27T11:57:05.348+0000,1 days 05:12:00.867000
+CSD-8874,-1,Outlier (Noise),N/A (Outlier),CSD-8874,2025-10-27T01:12:58.049+0000,23 days 13:41:46.025000
+CSD-8873,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8873,2025-10-24T19:31:31.507+0100,0 days 01:50:44.396000
+CSD-8872,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8872,2025-10-24T19:28:00.167+0100,0 days 01:45:56.690000
+CSD-8868,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8868,2025-10-24T09:03:32.855+0100,0 days 00:58:31.457000
+CSD-8867,-1,Outlier (Noise),N/A (Outlier),CSD-8867,2025-10-24T08:31:32.482+0100,19 days 05:43:56.691000
+CSD-8866,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8866,2025-10-23T23:27:44.894+0100,0 days 00:00:40.161000
+CSD-8863,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8863,2025-10-22T16:17:37.535+0100,0 days 01:21:11.750000
+CSD-8860,7,API Rate Limiting,External API/System Issue,CSD-8860,2025-10-22T15:39:42.081+0100,0 days 01:42:51.326000
+CSD-8858,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8858,2025-10-22T13:43:08.311+0100,1 days 05:46:09.918000
+CSD-8857,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8857,2025-10-22T13:15:34.185+0100,35 days 22:49:07.408000
+CSD-8856,-1,Outlier (Noise),N/A (Outlier),CSD-8856,2025-10-22T12:45:22.323+0100,0 days 01:08:35.818000
+CSD-8855,-1,Outlier (Noise),N/A (Outlier),CSD-8855,2025-10-22T07:09:31.864+0100,0 days 03:46:15.237000
+CSD-8852,-1,Outlier (Noise),N/A (Outlier),CSD-8852,2025-10-21T16:18:10.527+0100,0 days 05:42:46.602000
+CSD-8849,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8849,2025-10-21T11:29:29.942+0100,0 days 00:21:39.705000
+CSD-8848,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8848,2025-10-21T09:59:14.475+0100,0 days 03:00:37.456000
+CSD-8847,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8847,2025-10-21T00:12:14.683+0100,0 days 09:32:09.583000
+CSD-8846,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8846,2025-10-20T23:29:57.315+0100,0 days 09:54:34.264000
+CSD-8845,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8845,2025-10-20T20:08:39.447+0100,38 days 02:32:24.794000
+CSD-8844,9,IP Whitelisting Issues,Infrastructure/Security,CSD-8844,2025-10-20T17:26:24.524+0100,0 days 00:20:34.184000
+CSD-8843,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8843,2025-10-20T05:22:34.578+0100,127 days 10:21:53.124000
+CSD-8841,-1,Outlier (Noise),N/A (Outlier),CSD-8841,2025-10-17T18:32:34.140+0100,0 days 02:07:24.771000
+CSD-8840,-1,Outlier (Noise),N/A (Outlier),CSD-8840,2025-10-17T15:11:57.340+0100,5 days 06:16:10.657000
+CSD-8837,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8837,2025-10-17T12:33:39.154+0100,0 days 00:42:16.768000
+CSD-8836,-1,Outlier (Noise),N/A (Outlier),CSD-8836,2025-10-17T10:19:36.441+0100,7 days 02:59:04.740000
+CSD-8835,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8835,2025-10-17T06:53:18.159+0100,0 days 08:35:22.609000
+CSD-8834,-1,Outlier (Noise),N/A (Outlier),CSD-8834,2025-10-16T18:30:50.244+0100,0 days 21:18:36.025000
+CSD-8833,-1,Outlier (Noise),N/A (Outlier),CSD-8833,2025-10-16T17:50:39.529+0100,0 days 21:16:26.841000
+CSD-8832,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8832,2025-10-16T16:32:06.063+0100,42 days 06:08:22.616000
+CSD-8828,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8828,2025-10-16T11:05:33.392+0100,13 days 04:00:33.834000
+CSD-8827,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8827,2025-10-16T09:39:44.785+0100,32 days 04:10:43.943000
+CSD-8826,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8826,2025-10-16T09:26:37.509+0100,0 days 00:36:33.621000
+CSD-8825,-1,Outlier (Noise),N/A (Outlier),CSD-8825,2025-10-16T07:57:03.112+0100,0 days 04:47:54.933000
+CSD-8823,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8823,2025-10-15T19:39:07.956+0100,0 days 01:00:07.683000
+CSD-8820,11,SSL Certificate Expiration,Infrastructure/Security,CSD-8820,2025-10-14T21:11:41.830+0100,0 days 00:00:13.390000
+CSD-8818,-1,Outlier (Noise),N/A (Outlier),CSD-8818,2025-10-14T20:01:54.906+0100,1 days 03:06:44.759000
+CSD-8817,-1,Outlier (Noise),N/A (Outlier),CSD-8817,2025-10-14T18:56:35.069+0100,5 days 21:04:06.023000
+CSD-8816,-1,Outlier (Noise),N/A (Outlier),CSD-8816,2025-10-14T16:19:47.149+0100,0 days 04:12:27.331000
+CSD-8815,-1,Outlier (Noise),N/A (Outlier),CSD-8815,2025-10-14T15:48:11.249+0100,0 days 22:20:04.251000
+CSD-8813,-1,Outlier (Noise),N/A (Outlier),CSD-8813,2025-10-14T11:59:24.442+0100,0 days 00:19:59.891000
+CSD-8812,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8812,2025-10-14T11:36:30.359+0100,0 days 01:44:18.348000
+CSD-8811,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8811,2025-10-14T08:21:35.259+0100,0 days 08:47:31.193000
+CSD-8810,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8810,2025-10-14T01:42:53.950+0100,0 days 09:26:31.860000
+CSD-8809,10,Custom Scripting Issues,Custom Scripting Failure,CSD-8809,2025-10-13T23:31:50.675+0100,0 days 11:28:05.495000
+CSD-8806,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8806,2025-10-13T16:23:20.887+0100,0 days 00:16:09.869000
+CSD-8805,-1,Outlier (Noise),N/A (Outlier),CSD-8805,2025-10-13T13:41:29.055+0100,2 days 02:21:21.802000
+CSD-8804,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8804,2025-10-13T12:54:17.804+0100,0 days 00:19:18.412000
+CSD-8803,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8803,2025-10-13T12:25:21.963+0100,0 days 01:21:12.105000
+CSD-8802,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-8802,2025-10-13T11:19:53.434+0100,0 days 00:32:16.248000
+CSD-8801,-1,Outlier (Noise),N/A (Outlier),CSD-8801,2025-10-13T10:57:22.906+0100,17 days 00:01:19.208000
+CSD-8800,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-8800,2025-10-13T09:49:48.582+0100,0 days 00:41:10.500000
+CSD-8799,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8799,2025-10-13T09:48:35.405+0100,0 days 00:39:30.628000
+CSD-8798,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8798,2025-10-13T09:37:40.902+0100,133 days 02:23:08.036000
+CSD-8797,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8797,2025-10-13T08:55:56.433+0100,0 days 00:33:09.268000
+CSD-8796,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8796,2025-10-13T08:17:11.315+0100,0 days 01:18:20.727000
+CSD-8794,-1,Outlier (Noise),N/A (Outlier),CSD-8794,2025-10-10T15:52:52.140+0100,0 days 01:27:59.344000
+CSD-8793,-1,Outlier (Noise),N/A (Outlier),CSD-8793,2025-10-10T14:32:32.325+0100,10 days 00:58:18.616000
+CSD-8792,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8792,2025-10-10T13:11:59.549+0100,0 days 02:21:52.385000
+CSD-8791,-1,Outlier (Noise),N/A (Outlier),CSD-8791,2025-10-10T07:51:05.662+0100,0 days 02:27:04.519000
+CSD-8790,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8790,2025-10-10T07:24:28.731+0100,0 days 02:38:23.157000
+CSD-8789,-1,Outlier (Noise),N/A (Outlier),CSD-8789,2025-10-09T16:54:57.585+0100,14 days 21:09:39.778000
+CSD-8788,-1,Outlier (Noise),N/A (Outlier),CSD-8788,2025-10-09T15:35:45.902+0100,4 days 23:06:10.508000
+CSD-8787,-1,Outlier (Noise),N/A (Outlier),CSD-8787,2025-10-09T14:55:12.234+0100,0 days 00:46:57.420000
+CSD-8786,-1,Outlier (Noise),N/A (Outlier),CSD-8786,2025-10-09T13:45:31.235+0100,4 days 02:44:30.618000
+CSD-8785,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8785,2025-10-09T09:04:09.200+0100,41 days 06:48:12.652000
+CSD-8784,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8784,2025-10-09T08:46:33.245+0100,4 days 07:54:37.610000
+CSD-8783,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8783,2025-10-09T04:35:33.600+0100,0 days 04:52:18.858000
+CSD-8781,-1,Outlier (Noise),N/A (Outlier),CSD-8781,2025-10-08T15:29:45.933+0100,7 days 00:35:19.717000
+CSD-8780,-1,Outlier (Noise),N/A (Outlier),CSD-8780,2025-10-08T15:11:12.596+0100,1 days 22:40:47.899000
+CSD-8779,-1,Outlier (Noise),N/A (Outlier),CSD-8779,2025-10-08T11:36:45.254+0100,0 days 00:27:44.619000
+CSD-8778,-1,Outlier (Noise),N/A (Outlier),CSD-8778,2025-10-08T09:41:31.389+0100,1 days 03:12:37.969000
+CSD-8777,-1,Outlier (Noise),N/A (Outlier),CSD-8777,2025-10-08T09:26:54.139+0100,13 days 03:52:05.828000
+CSD-8776,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8776,2025-10-08T09:17:49.525+0100,1 days 00:18:47.127000
+CSD-8774,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8774,2025-10-07T16:45:32.330+0100,12 days 22:53:59.112000
+CSD-8773,-1,Outlier (Noise),N/A (Outlier),CSD-8773,2025-10-07T16:44:29.827+0100,0 days 23:43:31.806000
+CSD-8772,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8772,2025-10-07T15:52:49.179+0100,139 days 23:50:39.710000
+CSD-8770,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8770,2025-10-07T14:41:10.941+0100,14 days 03:02:09.057000
+CSD-8769,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8769,2025-10-07T14:34:12.359+0100,0 days 01:08:46.408000
+CSD-8768,-1,Outlier (Noise),N/A (Outlier),CSD-8768,2025-10-07T10:48:20.236+0100,70 days 22:49:26.650000
+CSD-8767,-1,Outlier (Noise),N/A (Outlier),CSD-8767,2025-10-07T09:07:29.045+0100,0 days 03:15:13.918000
+CSD-8765,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8765,2025-10-06T13:25:31.783+0100,0 days 05:41:43.167000
+CSD-8764,-1,Outlier (Noise),N/A (Outlier),CSD-8764,2025-10-06T12:09:35.618+0100,3 days 10:03:44.705000
+CSD-8763,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8763,2025-10-06T11:29:15.058+0100,0 days 05:34:12.547000
+CSD-8762,-1,Outlier (Noise),N/A (Outlier),CSD-8762,2025-10-06T09:10:56.491+0100,0 days 00:41:47.972000
+CSD-8761,-1,Outlier (Noise),N/A (Outlier),CSD-8761,2025-10-03T17:02:11.459+0100,0 days 02:29:33.896000
+CSD-8759,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8759,2025-10-03T13:14:24.461+0100,0 days 00:08:13.365000
+CSD-8758,-1,Outlier (Noise),N/A (Outlier),CSD-8758,2025-10-03T11:49:58.156+0100,5 days 23:11:50.679000
+CSD-8757,-1,Outlier (Noise),N/A (Outlier),CSD-8757,2025-10-03T11:32:12.859+0100,144 days 05:50:18.256000
+CSD-8756,-1,Outlier (Noise),N/A (Outlier),CSD-8756,2025-10-03T10:48:33.867+0100,0 days 00:45:37.319000
+CSD-8755,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8755,2025-10-03T08:42:29.102+0100,0 days 01:03:25.529000
+CSD-8753,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8753,2025-10-02T18:44:21.682+0100,47 days 21:06:31.209000
+CSD-8752,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8752,2025-10-02T14:57:48.065+0100,0 days 00:47:32.461000
+CSD-8751,-1,Outlier (Noise),N/A (Outlier),CSD-8751,2025-10-02T14:51:16.746+0100,0 days 19:20:54.014000
+CSD-8749,-1,Outlier (Noise),N/A (Outlier),CSD-8749,2025-10-02T09:00:08.167+0100,144 days 09:30:29.097000
+CSD-8747,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8747,2025-10-01T20:17:16.591+0100,0 days 00:48:03.510000
+CSD-8746,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8746,2025-10-01T17:06:28.623+0100,0 days 02:43:45.768000
+CSD-8744,-1,Outlier (Noise),N/A (Outlier),CSD-8744,2025-10-01T15:16:21.921+0100,0 days 00:42:40.328000
+CSD-8743,-1,Outlier (Noise),N/A (Outlier),CSD-8743,2025-10-01T11:19:43.268+0100,0 days 01:17:31.057000
+CSD-8742,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-8742,2025-10-01T10:28:14.553+0100,2 days 02:45:03.058000
+CSD-8741,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8741,2025-09-30T16:43:28.140+0100,0 days 00:27:11.457000
+CSD-8738,-1,Outlier (Noise),N/A (Outlier),CSD-8738,2025-09-29T16:13:58.396+0100,1 days 01:55:56.992000
+CSD-8737,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8737,2025-09-29T14:46:12.745+0100,51 days 01:04:11.814000
+CSD-8734,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8734,2025-09-29T08:28:41.733+0100,129 days 07:27:58.961000
+CSD-8733,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8733,2025-09-29T07:58:16.258+0100,0 days 01:33:17.262000
+CSD-8732,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8732,2025-09-28T10:59:35.013+0100,25 days 03:15:45.140000
+CSD-8731,10,Custom Scripting Issues,Custom Scripting Failure,CSD-8731,2025-09-26T22:54:20.752+0100,2 days 11:04:02.539000
+CSD-8729,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8729,2025-09-26T18:28:03.411+0100,6 days 18:49:01.558000
+CSD-8728,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8728,2025-09-26T16:43:49.124+0100,19 days 03:19:19.307000
+CSD-8727,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8727,2025-09-26T14:49:34.360+0100,151 days 02:35:41.972000
+CSD-8724,7,API Rate Limiting,External API/System Issue,CSD-8724,2025-09-26T11:40:31.355+0100,59 days 00:22:00.728000
+CSD-8723,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8723,2025-09-26T09:37:05.078+0100,0 days 01:35:41.022000
+CSD-8720,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8720,2025-09-26T04:13:34.865+0100,4 days 08:32:05.315000
+CSD-8718,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8718,2025-09-25T21:21:40.086+0100,0 days 00:30:04.711000
+CSD-8717,-1,Outlier (Noise),N/A (Outlier),CSD-8717,2025-09-25T17:36:39.705+0100,0 days 00:21:46.412000
+CSD-8716,-1,Outlier (Noise),N/A (Outlier),CSD-8716,2025-09-25T11:07:34.566+0100,0 days 01:35:58.143000
+CSD-8715,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8715,2025-09-25T09:17:17.292+0100,0 days 00:28:13.548000
+CSD-8714,-1,Outlier (Noise),N/A (Outlier),CSD-8714,2025-09-25T09:04:31.072+0100,0 days 00:37:40.747000
+CSD-8713,-1,Outlier (Noise),N/A (Outlier),CSD-8713,2025-09-25T07:28:08.638+0100,0 days 04:22:15.298000
+CSD-8710,-1,Outlier (Noise),N/A (Outlier),CSD-8710,2025-09-24T15:46:05.898+0100,0 days 00:00:15.116000
+CSD-8708,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8708,2025-09-24T14:49:31.298+0100,1 days 01:14:40.514000
+CSD-8707,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8707,2025-09-24T14:22:54.412+0100,35 days 20:34:26.762000
+CSD-8704,-1,Outlier (Noise),N/A (Outlier),CSD-8704,2025-09-24T12:12:45.740+0100,0 days 00:26:49.991000
+CSD-8703,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8703,2025-09-24T11:29:54.672+0100,0 days 01:33:27.968000
+CSD-8700,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8700,2025-09-23T16:12:42.703+0100,30 days 21:52:07.327000
+CSD-8699,-1,Outlier (Noise),N/A (Outlier),CSD-8699,2025-09-23T15:16:32.304+0100,0 days 01:06:58.689000
+CSD-8698,-1,Outlier (Noise),N/A (Outlier),CSD-8698,2025-09-23T14:23:26.454+0100,0 days 00:05:48.736000
+CSD-8696,12,Production Patching Issues,Infrastructure/Security,CSD-8696,2025-09-23T11:21:34.691+0100,28 days 06:21:58.031000
+CSD-8695,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8695,2025-09-23T11:01:21.844+0100,8 days 02:39:08.891000
+CSD-8694,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8694,2025-09-23T08:42:21.018+0100,0 days 00:49:07.037000
+CSD-8693,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8693,2025-09-23T02:17:08.541+0100,13 days 15:07:55.216000
+CSD-8692,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8692,2025-09-22T18:05:00.558+0100,2 days 01:21:32.897000
+CSD-8691,-1,Outlier (Noise),N/A (Outlier),CSD-8691,2025-09-22T17:56:27.875+0100,57 days 21:53:18.912000
+CSD-8690,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8690,2025-09-22T17:04:34.651+0100,0 days 01:26:01.500000
+CSD-8689,-1,Outlier (Noise),N/A (Outlier),CSD-8689,2025-09-22T16:45:38.612+0100,0 days 01:15:37.552000
+CSD-8688,-1,Outlier (Noise),N/A (Outlier),CSD-8688,2025-09-22T14:17:18.988+0100,0 days 07:54:36.050000
+CSD-8687,12,Production Patching Issues,Infrastructure/Security,CSD-8687,2025-09-22T14:11:41.580+0100,4 days 00:22:05.993000
+CSD-8686,-1,Outlier (Noise),N/A (Outlier),CSD-8686,2025-09-22T13:37:23.697+0100,0 days 00:14:06.349000
+CSD-8685,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8685,2025-09-22T13:29:07.942+0100,0 days 00:27:00.759000
+CSD-8684,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-8684,2025-09-22T12:57:41.710+0100,0 days 00:24:10.665000
+CSD-8683,-1,Outlier (Noise),N/A (Outlier),CSD-8683,2025-09-22T12:18:03.047+0100,59 days 00:44:20.753000
+CSD-8682,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8682,2025-09-22T09:03:16.450+0100,0 days 00:51:28.605000
+CSD-8681,-1,Outlier (Noise),N/A (Outlier),CSD-8681,2025-09-22T07:59:37.476+0100,0 days 01:59:48.356000
+CSD-8680,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8680,2025-09-20T20:32:12.862+0100,1 days 20:53:39.567000
+CSD-8678,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8678,2025-09-19T20:34:46.398+0100,0 days 01:22:13.059000
+CSD-8677,-1,Outlier (Noise),N/A (Outlier),CSD-8677,2025-09-19T16:16:46.982+0100,0 days 03:53:24.424000
+CSD-8676,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8676,2025-09-19T14:59:35.737+0100,0 days 03:10:45.199000
+CSD-8673,-1,Outlier (Noise),N/A (Outlier),CSD-8673,2025-09-19T09:30:01.311+0100,25 days 03:45:46.926000
+CSD-8672,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8672,2025-09-19T07:20:07.858+0100,0 days 02:16:00.173000
+CSD-8670,-1,Outlier (Noise),N/A (Outlier),CSD-8670,2025-09-18T22:45:06.928+0100,0 days 18:46:50.260000
+CSD-8669,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8669,2025-09-18T16:46:31.977+0100,0 days 20:35:17.088000
+CSD-8668,-1,Outlier (Noise),N/A (Outlier),CSD-8668,2025-09-18T16:03:13.283+0100,13 days 03:21:53.996000
+CSD-8667,-1,Outlier (Noise),N/A (Outlier),CSD-8667,2025-09-18T13:30:06.478+0100,6 days 01:21:39.509000
+CSD-8666,-1,Outlier (Noise),N/A (Outlier),CSD-8666,2025-09-18T10:30:31.528+0100,1 days 05:27:10.888000
+CSD-8665,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8665,2025-09-18T10:00:38.885+0100,0 days 06:35:35.577000
+CSD-8662,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8662,2025-09-17T18:28:47.267+0100,1 days 16:03:10.314000
+CSD-8661,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-8661,2025-09-17T18:13:04.313+0100,0 days 01:15:57.111000
+CSD-8660,-1,Outlier (Noise),N/A (Outlier),CSD-8660,2025-09-17T16:20:43.254+0100,14 days 19:24:21.331000
+CSD-8659,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8659,2025-09-17T15:42:39.291+0100,0 days 00:15:06.414000
+CSD-8658,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8658,2025-09-17T13:54:23.451+0100,0 days 01:38:42.609000
+CSD-8657,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8657,2025-09-17T11:33:21.515+0100,63 days 04:23:18.295000
+CSD-8656,-1,Outlier (Noise),N/A (Outlier),CSD-8656,2025-09-17T10:13:20.200+0100,0 days 06:00:59.852000
+CSD-8655,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8655,2025-09-17T09:43:40.798+0100,0 days 00:25:28.631000
+CSD-8654,-1,Outlier (Noise),N/A (Outlier),CSD-8654,2025-09-17T09:09:25.488+0100,0 days 07:06:31.392000
+CSD-8653,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8653,2025-09-16T17:30:54.910+0100,0 days 00:29:04.791000
+CSD-8652,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8652,2025-09-16T11:46:33.751+0100,0 days 02:29:27.368000
+CSD-8651,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8651,2025-09-16T09:57:30.505+0100,0 days 01:52:24.731000
+CSD-8650,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8650,2025-09-16T09:46:01.497+0100,0 days 00:17:44.849000
+CSD-8648,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8648,2025-09-15T16:21:54.763+0100,0 days 04:04:34.456000
+CSD-8645,-1,Outlier (Noise),N/A (Outlier),CSD-8645,2025-09-15T10:24:31.507+0100,9 days 01:14:30.135000
+CSD-8644,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8644,2025-09-15T08:43:06.394+0100,2 days 01:53:07.328000
+CSD-8638,-1,Outlier (Noise),N/A (Outlier),CSD-8638,2025-09-12T15:08:46.060+0100,0 days 01:33:54.645000
+CSD-8636,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8636,2025-09-12T12:50:49.218+0100,0 days 01:00:53.335000
+CSD-8635,7,API Rate Limiting,External API/System Issue,CSD-8635,2025-09-12T11:44:12.623+0100,33 days 23:51:51.205000
+CSD-8633,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8633,2025-09-12T09:41:33.642+0100,0 days 00:13:43.912000
+CSD-8631,-1,Outlier (Noise),N/A (Outlier),CSD-8631,2025-09-11T15:05:41.237+0100,10 days 23:29:25.618000
+CSD-8630,-1,Outlier (Noise),N/A (Outlier),CSD-8630,2025-09-11T12:24:19.225+0100,0 days 02:32:51.080000
+CSD-8629,-1,Outlier (Noise),N/A (Outlier),CSD-8629,2025-09-11T12:05:51.349+0100,0 days 00:47:14.693000
+CSD-8627,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8627,2025-09-11T10:19:34.084+0100,0 days 00:05:42.647000
+CSD-8624,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8624,2025-09-10T16:19:59.958+0100,0 days 00:18:08.570000
+CSD-8623,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8623,2025-09-10T15:28:54.929+0100,1 days 00:19:21.849000
+CSD-8622,-1,Outlier (Noise),N/A (Outlier),CSD-8622,2025-09-10T12:33:32.097+0100,61 days 04:33:59.822000
+CSD-8621,-1,Outlier (Noise),N/A (Outlier),CSD-8621,2025-09-09T18:48:13.722+0100,0 days 20:15:47.647000
+CSD-8616,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8616,2025-09-09T13:09:31.633+0100,131 days 23:21:21.570000
+CSD-8614,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8614,2025-09-09T11:34:34.434+0100,0 days 02:01:44.641000
+CSD-8613,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8613,2025-09-09T10:00:13.419+0100,1 days 00:06:25.086000
+CSD-8612,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8612,2025-09-09T07:16:51.312+0100,0 days 05:00:32.077000
+CSD-8611,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8611,2025-09-08T21:45:35.514+0100,27 days 19:41:06.786000
+CSD-8601,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8601,2025-09-08T16:56:31.428+0100,14 days 00:00:52.072000
+CSD-8600,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8600,2025-09-08T16:02:25.949+0100,3 days 22:40:27.770000
+CSD-8596,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8596,2025-09-08T10:37:47.631+0100,0 days 00:07:19.658000
+CSD-8595,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8595,2025-09-08T10:05:19.358+0100,0 days 00:25:24.659000
+CSD-8594,-1,Outlier (Noise),N/A (Outlier),CSD-8594,2025-09-08T09:23:37.215+0100,0 days 00:45:20.399000
+CSD-8593,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8593,2025-09-08T08:29:57.117+0100,1 days 05:00:29.346000
+CSD-8591,11,SSL Certificate Expiration,Infrastructure/Security,CSD-8591,2025-09-05T20:51:13.693+0100,0 days 00:00:15.581000
+CSD-8588,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8588,2025-09-05T13:52:42.181+0100,0 days 02:35:42.794000
+CSD-8587,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8587,2025-09-05T11:23:55.184+0100,0 days 00:32:26.938000
+CSD-8586,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8586,2025-09-04T22:53:52.824+0100,0 days 10:39:57.685000
+CSD-8585,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8585,2025-09-04T18:58:48.977+0100,12 days 13:58:47.330000
+CSD-8584,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8584,2025-09-04T15:04:31.562+0100,0 days 00:30:44.364000
+CSD-8582,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8582,2025-09-04T14:07:22.637+0100,0 days 03:15:26.719000
+CSD-8581,-1,Outlier (Noise),N/A (Outlier),CSD-8581,2025-09-04T12:04:29.829+0100,49 days 01:27:20.471000
+CSD-8572,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8572,2025-09-03T15:33:31.972+0100,0 days 00:11:40.325000
+CSD-8571,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8571,2025-09-03T12:30:31.951+0100,0 days 02:07:49.516000
+CSD-8570,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8570,2025-09-02T23:31:31.909+0100,1 days 13:01:09.058000
+CSD-8568,-1,Outlier (Noise),N/A (Outlier),CSD-8568,2025-09-02T17:09:16.432+0100,1 days 22:58:44.971000
+CSD-8566,-1,Outlier (Noise),N/A (Outlier),CSD-8566,2025-09-02T10:35:42.049+0100,0 days 00:51:55.444000
+CSD-8565,-1,Outlier (Noise),N/A (Outlier),CSD-8565,2025-09-02T10:17:31.728+0100,0 days 01:07:45.217000
+CSD-8563,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8563,2025-09-02T09:23:26.214+0100,0 days 02:19:59.443000
+CSD-8562,-1,Outlier (Noise),N/A (Outlier),CSD-8562,2025-09-02T06:58:36.901+0100,0 days 02:33:00.292000
+CSD-8560,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8560,2025-09-01T13:40:31.462+0100,2 days 21:18:32.450000
+CSD-8558,-1,Outlier (Noise),N/A (Outlier),CSD-8558,2025-09-01T11:45:18.513+0100,0 days 22:33:21.408000
+CSD-8557,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8557,2025-09-01T11:34:51.602+0100,0 days 00:07:21.505000
+CSD-8556,-1,Outlier (Noise),N/A (Outlier),CSD-8556,2025-09-01T11:05:32.889+0100,0 days 00:15:26.528000
+CSD-8555,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8555,2025-09-01T10:23:41.484+0100,0 days 23:28:24.313000
+CSD-8554,-1,Outlier (Noise),N/A (Outlier),CSD-8554,2025-09-01T10:18:32.528+0100,79 days 05:31:37.095000
+CSD-8553,-1,Outlier (Noise),N/A (Outlier),CSD-8553,2025-09-01T09:26:33.749+0100,0 days 07:26:41.002000
+CSD-8552,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8552,2025-08-29T21:00:54.892+0100,6 days 13:25:26.269000
+CSD-8551,11,SSL Certificate Expiration,Infrastructure/Security,CSD-8551,2025-08-29T20:52:08.786+0100,3 days 11:04:35.726000
+CSD-8549,-1,Outlier (Noise),N/A (Outlier),CSD-8549,2025-08-29T13:04:25.305+0100,24 days 03:21:46.010000
+CSD-8548,-1,Outlier (Noise),N/A (Outlier),CSD-8548,2025-08-29T12:43:33.671+0100,0 days 01:32:57.258000
+CSD-8547,-1,Outlier (Noise),N/A (Outlier),CSD-8547,2025-08-29T09:21:15.883+0100,0 days 03:09:56.578000
+CSD-8546,-1,Outlier (Noise),N/A (Outlier),CSD-8546,2025-08-28T17:22:43.693+0100,0 days 03:39:27.511000
+CSD-8543,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8543,2025-08-28T13:17:26.503+0100,91 days 09:20:29.007000
+CSD-8541,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8541,2025-08-28T11:04:33.709+0100,4 days 05:38:59.729000
+CSD-8539,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8539,2025-08-28T10:43:35.515+0100,0 days 00:23:00.966000
+CSD-8537,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8537,2025-08-28T10:42:33.923+0100,0 days 00:23:45.176000
+CSD-8535,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8535,2025-08-28T09:38:11.302+0100,1 days 00:37:45.297000
+CSD-8532,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8532,2025-08-27T21:41:10.617+0100,0 days 00:00:12.272000
+CSD-8531,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8531,2025-08-27T19:31:50.281+0100,0 days 18:48:22.354000
+CSD-8528,-1,Outlier (Noise),N/A (Outlier),CSD-8528,2025-08-27T15:13:40.561+0100,7 days 01:05:14.662000
+CSD-8526,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8526,2025-08-27T11:34:02.742+0100,0 days 05:34:10.410000
+CSD-8524,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8524,2025-08-27T11:16:45.573+0100,1 days 10:03:04.438000
+CSD-8523,10,Custom Scripting Issues,Custom Scripting Failure,CSD-8523,2025-08-27T10:41:27.977+0100,0 days 00:27:48.259000
+CSD-8522,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8522,2025-08-27T10:38:06.091+0100,13 days 00:28:55.526000
+CSD-8519,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8519,2025-08-26T15:52:31.422+0100,5 days 20:20:00.535000
+CSD-8517,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8517,2025-08-26T09:45:28.403+0100,0 days 01:16:46.650000
+CSD-8516,-1,Outlier (Noise),N/A (Outlier),CSD-8516,2025-08-26T08:39:12.430+0100,0 days 02:02:42.003000
+CSD-8515,-1,Outlier (Noise),N/A (Outlier),CSD-8515,2025-08-25T18:51:49.509+0100,1 days 21:12:02.422000
+CSD-8514,-1,Outlier (Noise),N/A (Outlier),CSD-8514,2025-08-25T11:42:35.365+0100,14 days 05:23:01.581000
+CSD-8513,-1,Outlier (Noise),N/A (Outlier),CSD-8513,2025-08-25T10:14:31.558+0100,0 days 04:41:41.424000
+CSD-8512,-1,Outlier (Noise),N/A (Outlier),CSD-8512,2025-08-24T21:34:28.287+0100,15 days 13:44:15.874000
+CSD-8511,-1,Outlier (Noise),N/A (Outlier),CSD-8511,2025-08-22T17:17:32.502+0100,16 days 18:17:23.560000
+CSD-8510,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8510,2025-08-22T15:56:09.777+0100,0 days 02:19:36.910000
+CSD-8507,-1,Outlier (Noise),N/A (Outlier),CSD-8507,2025-08-21T19:48:57.185+0100,17 days 18:14:50.174000
+CSD-8506,8,Template Import Errors,Internal Platform/Connector Bug,CSD-8506,2025-08-21T18:21:29.325+0100,1 days 03:39:16.162000
+CSD-8505,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8505,2025-08-21T16:39:36.134+0100,1 days 03:05:40.186000
+CSD-8504,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8504,2025-08-21T16:38:57.047+0100,0 days 01:20:18.551000
+CSD-8503,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-8503,2025-08-21T16:15:42.389+0100,0 days 02:26:01.010000
+CSD-8497,-1,Outlier (Noise),N/A (Outlier),CSD-8497,2025-08-20T19:04:54.534+0100,8 days 18:20:13.369000
+CSD-8494,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8494,2025-08-20T15:07:06.800+0100,0 days 06:08:09.485000
+CSD-8491,-1,Outlier (Noise),N/A (Outlier),CSD-8491,2025-08-20T09:43:32.150+0100,14 days 03:17:59.100000
+CSD-8490,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8490,2025-08-20T05:33:38.949+0100,7 days 11:02:28.028000
+CSD-8489,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8489,2025-08-20T04:57:32.572+0100,0 days 05:55:18.082000
+CSD-8486,-1,Outlier (Noise),N/A (Outlier),CSD-8486,2025-08-19T20:36:40.289+0100,0 days 16:27:02.350000
+CSD-8485,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8485,2025-08-19T19:47:32.073+0100,111 days 21:31:32.229000
+CSD-8483,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8483,2025-08-19T15:45:29.438+0100,1 days 00:17:27.309000
+CSD-8482,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8482,2025-08-19T10:36:31.693+0100,0 days 00:50:59.250000
+CSD-8481,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8481,2025-08-19T10:18:10.874+0100,0 days 00:01:24.962000
+CSD-8479,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8479,2025-08-18T22:20:40.412+0100,1 days 15:17:31.712000
+CSD-8478,-1,Outlier (Noise),N/A (Outlier),CSD-8478,2025-08-18T21:29:31.823+0100,1 days 13:37:50.583000
+CSD-8477,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8477,2025-08-18T19:04:03.043+0100,20 days 16:24:45.407000
+CSD-8476,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8476,2025-08-18T10:49:19.970+0100,0 days 00:30:12.776000
+CSD-8475,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8475,2025-08-18T09:05:26.598+0100,4 days 01:52:03.235000
+CSD-8474,-1,Outlier (Noise),N/A (Outlier),CSD-8474,2025-08-15T21:43:58.774+0100,2 days 16:12:31.864000
+CSD-8473,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8473,2025-08-15T11:05:32.142+0100,0 days 00:09:18.568000
+CSD-8472,-1,Outlier (Noise),N/A (Outlier),CSD-8472,2025-08-15T10:03:27.572+0100,7 days 01:06:31.282000
+CSD-8471,-1,Outlier (Noise),N/A (Outlier),CSD-8471,2025-08-15T09:05:42.359+0100,0 days 03:12:03.995000
+CSD-8468,-1,Outlier (Noise),N/A (Outlier),CSD-8468,2025-08-14T17:17:32.170+0100,0 days 00:58:30.340000
+CSD-8466,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8466,2025-08-14T13:05:21.098+0100,0 days 00:39:26.045000
+CSD-8464,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8464,2025-08-13T20:59:22.790+0100,0 days 00:43:27.917000
+CSD-8463,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8463,2025-08-13T16:55:43.211+0100,5 days 21:11:23.616000
+CSD-8462,-1,Outlier (Noise),N/A (Outlier),CSD-8462,2025-08-13T16:36:44.906+0100,0 days 03:40:10.620000
+CSD-8461,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8461,2025-08-13T14:37:30.329+0100,0 days 07:27:45.351000
+CSD-8460,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8460,2025-08-13T10:06:21.824+0100,0 days 01:34:21.646000
+CSD-8459,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8459,2025-08-13T08:59:41.258+0100,0 days 03:00:00.387000
+CSD-8458,-1,Outlier (Noise),N/A (Outlier),CSD-8458,2025-08-13T01:30:38.023+0100,0 days 08:08:51.903000
+CSD-8457,-1,Outlier (Noise),N/A (Outlier),CSD-8457,2025-08-12T22:21:44.967+0100,0 days 11:29:57.125000
+CSD-8456,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8456,2025-08-12T19:13:29.764+0100,0 days 15:36:00.690000
+CSD-8455,-1,Outlier (Noise),N/A (Outlier),CSD-8455,2025-08-12T16:14:56.260+0100,0 days 01:15:08.311000
+CSD-8454,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8454,2025-08-12T15:49:08.576+0100,0 days 01:31:26.929000
+CSD-8453,8,Template Import Errors,Internal Platform/Connector Bug,CSD-8453,2025-08-12T13:52:30.405+0100,0 days 21:14:51.248000
+CSD-8452,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8452,2025-08-12T09:39:12.524+0100,0 days 00:54:11.257000
+CSD-8450,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8450,2025-08-12T02:19:43.167+0100,125 days 14:25:48.127000
+CSD-8449,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8449,2025-08-12T00:34:26.607+0100,0 days 15:36:07.551000
+CSD-8448,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8448,2025-08-11T21:08:19.559+0100,0 days 00:52:39.421000
+CSD-8445,-1,Outlier (Noise),N/A (Outlier),CSD-8445,2025-08-11T15:16:15.862+0100,1 days 01:08:02.681000
+CSD-8444,-1,Outlier (Noise),N/A (Outlier),CSD-8444,2025-08-11T14:03:49.739+0100,3 days 20:17:18.065000
+CSD-8440,-1,Outlier (Noise),N/A (Outlier),CSD-8440,2025-08-08T22:30:44.097+0100,0 days 12:13:21.405000
+CSD-8439,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8439,2025-08-08T21:31:50.909+0100,2 days 23:56:31.938000
+CSD-8438,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8438,2025-08-08T20:23:23.228+0100,3 days 22:32:47.819000
+CSD-8437,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8437,2025-08-08T18:03:01.592+0100,5 days 19:57:06.687000
+CSD-8436,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8436,2025-08-08T14:38:31.696+0100,0 days 01:00:56.394000
+CSD-8433,-1,Outlier (Noise),N/A (Outlier),CSD-8433,2025-08-08T03:08:34.900+0100,0 days 07:45:11.856000
+CSD-8431,9,IP Whitelisting Issues,Infrastructure/Security,CSD-8431,2025-08-07T16:18:57.623+0100,0 days 00:31:37.267000
+CSD-8430,9,IP Whitelisting Issues,Infrastructure/Security,CSD-8430,2025-08-07T15:33:57.071+0100,0 days 00:09:15.635000
+CSD-8429,-1,Outlier (Noise),N/A (Outlier),CSD-8429,2025-08-07T10:40:31.993+0100,0 days 03:40:48.684000
+CSD-8428,-1,Outlier (Noise),N/A (Outlier),CSD-8428,2025-08-07T07:53:46.797+0100,0 days 03:53:12.011000
+CSD-8427,-1,Outlier (Noise),N/A (Outlier),CSD-8427,2025-08-06T18:00:08.447+0100,0 days 01:51:44.807000
+CSD-8426,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8426,2025-08-06T15:57:06.090+0100,4 days 23:35:04.313000
+CSD-8425,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8425,2025-08-06T14:36:06.467+0100,28 days 21:07:04.518000
+CSD-8421,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8421,2025-08-05T19:04:49.873+0100,6 days 01:00:42.418000
+CSD-8420,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8420,2025-08-05T17:18:21.329+0100,0 days 02:24:11.204000
+CSD-8419,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8419,2025-08-05T14:42:31.406+0100,0 days 02:51:21.438000
+CSD-8418,-1,Outlier (Noise),N/A (Outlier),CSD-8418,2025-08-05T13:21:06.438+0100,0 days 00:28:32.517000
+CSD-8417,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8417,2025-08-05T13:06:37.079+0100,0 days 00:08:48.328000
+CSD-8416,7,API Rate Limiting,External API/System Issue,CSD-8416,2025-08-05T11:05:55.062+0100,48 days 02:38:47.222000
+CSD-8415,-1,Outlier (Noise),N/A (Outlier),CSD-8415,2025-08-05T11:00:38.069+0100,0 days 02:15:06.768000
+CSD-8413,8,Template Import Errors,Internal Platform/Connector Bug,CSD-8413,2025-08-05T09:08:32.085+0100,0 days 02:01:24.312000
+CSD-8411,-1,Outlier (Noise),N/A (Outlier),CSD-8411,2025-08-04T16:26:21.098+0100,0 days 00:06:58.345000
+CSD-8409,-1,Outlier (Noise),N/A (Outlier),CSD-8409,2025-08-04T12:39:11.207+0100,8 days 21:53:53.897000
+CSD-8408,-1,Outlier (Noise),N/A (Outlier),CSD-8408,2025-08-04T11:01:09.751+0100,0 days 01:16:18.850000
+CSD-8407,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8407,2025-08-04T10:26:08.058+0100,0 days 04:14:46.597000
+CSD-8406,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8406,2025-08-04T08:51:54.580+0100,0 days 06:34:35.174000
+CSD-8404,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8404,2025-08-01T20:16:19.768+0100,0 days 00:32:42.076000
+CSD-8403,-1,Outlier (Noise),N/A (Outlier),CSD-8403,2025-08-01T16:21:32.706+0100,2 days 16:58:55.318000
+CSD-8402,-1,Outlier (Noise),N/A (Outlier),CSD-8402,2025-08-01T16:15:47.144+0100,5 days 14:20:34.383000
+CSD-8401,-1,Outlier (Noise),N/A (Outlier),CSD-8401,2025-08-01T12:17:51.284+0100,178 days 01:07:30.117000
+CSD-8400,-1,Outlier (Noise),N/A (Outlier),CSD-8400,2025-07-31T21:18:36.919+0100,5 days 19:39:15.250000
+CSD-8399,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8399,2025-07-31T17:44:55.206+0100,5 days 23:09:08.931000
+CSD-8398,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8398,2025-07-31T17:25:32.225+0100,0 days 00:27:34.369000
+CSD-8397,12,Production Patching Issues,Infrastructure/Security,CSD-8397,2025-07-31T16:22:33.091+0100,0 days 17:35:30.741000
+CSD-8396,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8396,2025-07-31T16:15:53.495+0100,6 days 23:03:29.864000
+CSD-8395,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8395,2025-07-31T13:53:34.799+0100,0 days 00:58:30.860000
+CSD-8394,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8394,2025-07-31T11:48:35.343+0100,0 days 01:40:41.803000
+CSD-8393,-1,Outlier (Noise),N/A (Outlier),CSD-8393,2025-07-31T11:01:31.581+0100,0 days 00:13:16.903000
+CSD-8392,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8392,2025-07-31T04:02:55.963+0100,0 days 07:07:05.336000
+CSD-8391,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8391,2025-07-30T18:04:33.310+0100,4 days 22:50:46.830000
+CSD-8390,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8390,2025-07-30T17:48:08.191+0100,0 days 03:29:21.218000
+CSD-8389,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8389,2025-07-30T17:44:48.279+0100,0 days 20:31:23.546000
+CSD-8387,-1,Outlier (Noise),N/A (Outlier),CSD-8387,2025-07-30T15:38:32.664+0100,53 days 17:29:32.041000
+CSD-8384,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8384,2025-07-30T10:55:32.097+0100,0 days 02:47:06.614000
+CSD-8383,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8383,2025-07-30T10:51:12.940+0100,40 days 00:31:59.345000
+CSD-8382,-1,Outlier (Noise),N/A (Outlier),CSD-8382,2025-07-30T10:05:51.278+0100,40 days 01:17:03.533000
+CSD-8381,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8381,2025-07-30T03:58:22.850+0100,2 days 10:35:02.463000
+CSD-8380,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8380,2025-07-29T15:33:04.662+0100,0 days 00:04:04.048000
+CSD-8379,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8379,2025-07-29T14:35:54.490+0100,0 days 01:51:01.892000
+CSD-8378,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8378,2025-07-29T14:24:24.721+0100,0 days 01:03:54.528000
+CSD-8377,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8377,2025-07-29T14:06:07.736+0100,0 days 00:07:54.174000
+CSD-8376,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8376,2025-07-29T10:21:00.906+0100,0 days 00:10:03.473000
+CSD-8373,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-8373,2025-07-29T09:28:33.029+0100,0 days 01:11:07.854000
+CSD-8372,-1,Outlier (Noise),N/A (Outlier),CSD-8372,2025-07-28T21:02:35.167+0100,0 days 00:51:39.235000
+CSD-8371,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8371,2025-07-28T13:18:38.129+0100,1 days 01:04:22.673000
+CSD-8370,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8370,2025-07-26T18:29:26.326+0100,1 days 22:56:52.426000
+CSD-8369,-1,Outlier (Noise),N/A (Outlier),CSD-8369,2025-07-25T16:00:57.533+0100,0 days 00:10:54.179000
+CSD-8366,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8366,2025-07-24T18:10:54.705+0100,5 days 03:44:32.089000
+CSD-8365,-1,Outlier (Noise),N/A (Outlier),CSD-8365,2025-07-24T17:59:31.739+0100,0 days 15:19:53.507000
+CSD-8363,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8363,2025-07-24T16:45:10.019+0100,0 days 03:48:41.478000
+CSD-8362,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8362,2025-07-24T13:58:00.226+0100,0 days 03:02:13.132000
+CSD-8361,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8361,2025-07-24T11:24:45.875+0100,0 days 02:09:08.558000
+CSD-8359,-1,Outlier (Noise),N/A (Outlier),CSD-8359,2025-07-24T09:38:25.082+0100,43 days 00:57:44.877000
+CSD-8357,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8357,2025-07-23T22:49:17.828+0100,0 days 08:23:02.724000
+CSD-8356,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8356,2025-07-23T20:48:14.736+0100,0 days 18:43:02.145000
+CSD-8354,11,SSL Certificate Expiration,Infrastructure/Security,CSD-8354,2025-07-23T17:19:58.519+0100,0 days 00:00:20.011000
+CSD-8349,-1,Outlier (Noise),N/A (Outlier),CSD-8349,2025-07-22T17:39:23.895+0100,6 days 20:43:07.379000
+CSD-8347,-1,Outlier (Noise),N/A (Outlier),CSD-8347,2025-07-22T14:37:03.904+0100,1 days 02:00:19.195000
+CSD-8346,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8346,2025-07-22T12:16:01.868+0100,0 days 02:22:06.947000
+CSD-8344,-1,Outlier (Noise),N/A (Outlier),CSD-8344,2025-07-22T09:27:45.637+0100,3 days 12:31:22.799000
+CSD-8343,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8343,2025-07-22T09:20:10.706+0100,0 days 01:56:12.118000
+CSD-8342,-1,Outlier (Noise),N/A (Outlier),CSD-8342,2025-07-22T08:54:34.453+0100,0 days 05:43:20.352000
+CSD-8338,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8338,2025-07-21T15:25:28.653+0100,2 days 22:53:23.186000
+CSD-8337,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8337,2025-07-21T12:20:48.298+0100,1 days 03:29:07.915000
+CSD-8336,-1,Outlier (Noise),N/A (Outlier),CSD-8336,2025-07-21T12:20:26.960+0100,0 days 03:40:49.580000
+CSD-8335,-1,Outlier (Noise),N/A (Outlier),CSD-8335,2025-07-21T10:49:15.593+0100,0 days 01:36:32.751000
+CSD-8334,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8334,2025-07-21T10:42:37.999+0100,0 days 01:28:58.849000
+CSD-8333,-1,Outlier (Noise),N/A (Outlier),CSD-8333,2025-07-21T08:05:36.546+0100,0 days 01:30:32.629000
+CSD-8331,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8331,2025-07-18T18:23:02.577+0100,3 days 19:34:37.366000
+CSD-8330,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8330,2025-07-18T16:55:29.604+0100,3 days 23:01:02.761000
+CSD-8329,-1,Outlier (Noise),N/A (Outlier),CSD-8329,2025-07-18T16:41:26.553+0100,0 days 00:51:27.302000
+CSD-8327,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8327,2025-07-18T15:23:32.147+0100,0 days 00:08:10.607000
+CSD-8325,7,API Rate Limiting,External API/System Issue,CSD-8325,2025-07-17T20:42:14.564+0100,1 days 01:11:06.480000
+CSD-8323,-1,Outlier (Noise),N/A (Outlier),CSD-8323,2025-07-17T13:43:31.889+0100,0 days 00:07:29.670000
+CSD-8322,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8322,2025-07-17T11:07:58.113+0100,0 days 01:15:35.053000
+CSD-8321,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8321,2025-07-16T20:11:32.425+0100,1 days 00:07:07.359000
+CSD-8320,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8320,2025-07-16T19:15:20.671+0100,0 days 00:00:30.994000
+CSD-8319,-1,Outlier (Noise),N/A (Outlier),CSD-8319,2025-07-16T15:48:39.249+0100,0 days 01:33:04.989000
+CSD-8318,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8318,2025-07-16T10:56:14.862+0100,1 days 01:40:23.806000
+CSD-8317,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8317,2025-07-16T10:12:19.790+0100,19 days 07:21:03.624000
+CSD-8315,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8315,2025-07-15T18:41:32.070+0100,0 days 19:31:23.979000
+CSD-8314,-1,Outlier (Noise),N/A (Outlier),CSD-8314,2025-07-15T13:57:55.107+0100,0 days 03:55:53.721000
+CSD-8313,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8313,2025-07-15T13:40:39.281+0100,0 days 23:15:41.198000
+CSD-8312,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8312,2025-07-15T12:54:55.158+0100,0 days 00:14:52.422000
+CSD-8311,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8311,2025-07-15T09:19:53.626+0100,0 days 00:57:15.223000
+CSD-8310,9,IP Whitelisting Issues,Infrastructure/Security,CSD-8310,2025-07-15T08:48:32.139+0100,0 days 07:39:41.474000
+CSD-8309,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8309,2025-07-14T18:44:04.968+0100,0 days 19:58:13.450000
+CSD-8308,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8308,2025-07-14T16:45:47.111+0100,1 days 21:37:01.114000
+CSD-8307,-1,Outlier (Noise),N/A (Outlier),CSD-8307,2025-07-14T12:30:39.625+0100,0 days 01:30:58.012000
+CSD-8305,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8305,2025-07-14T09:23:56.036+0100,0 days 02:43:44.391000
+CSD-8300,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8300,2025-07-10T11:53:51.548+0100,0 days 00:31:54.825000
+CSD-8299,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8299,2025-07-10T09:55:04.967+0100,0 days 02:18:11.686000
+CSD-8298,-1,Outlier (Noise),N/A (Outlier),CSD-8298,2025-07-09T19:51:21.317+0100,0 days 16:35:39.362000
+CSD-8297,-1,Outlier (Noise),N/A (Outlier),CSD-8297,2025-07-09T18:55:31.447+0100,0 days 17:32:12.553000
+CSD-8296,-1,Outlier (Noise),N/A (Outlier),CSD-8296,2025-07-09T18:25:58.254+0100,0 days 20:11:28.750000
+CSD-8295,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8295,2025-07-09T17:01:04.293+0100,1 days 21:17:13.649000
+CSD-8294,-1,Outlier (Noise),N/A (Outlier),CSD-8294,2025-07-09T16:46:53.960+0100,5 days 17:57:16.498000
+CSD-8293,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8293,2025-07-09T15:58:36.816+0100,0 days 01:14:44.713000
+CSD-8291,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8291,2025-07-09T12:22:44.444+0100,5 days 23:31:06.540000
+CSD-8290,-1,Outlier (Noise),N/A (Outlier),CSD-8290,2025-07-09T12:20:05.132+0100,0 days 00:37:15.193000
+CSD-8289,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8289,2025-07-09T08:16:19.218+0100,0 days 01:56:20.766000
+CSD-8288,-1,Outlier (Noise),N/A (Outlier),CSD-8288,2025-07-09T07:36:35.393+0100,0 days 02:27:09.258000
+CSD-8287,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8287,2025-07-08T16:22:20.169+0100,0 days 01:47:49.221000
+CSD-8286,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8286,2025-07-08T13:49:16.491+0100,0 days 19:40:18.081000
+CSD-8285,-1,Outlier (Noise),N/A (Outlier),CSD-8285,2025-07-08T12:05:52.238+0100,100 days 05:21:35.233000
+CSD-8281,7,API Rate Limiting,External API/System Issue,CSD-8281,2025-07-07T20:41:23.420+0100,0 days 01:24:00.326000
+CSD-8280,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8280,2025-07-07T16:48:32.304+0100,0 days 00:23:09.021000
+CSD-8278,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8278,2025-07-07T11:52:28.844+0100,1 days 06:07:49.690000
+CSD-8277,-1,Outlier (Noise),N/A (Outlier),CSD-8277,2025-07-07T11:16:57.945+0100,1 days 00:14:39.989000
+CSD-8276,-1,Outlier (Noise),N/A (Outlier),CSD-8276,2025-07-07T06:54:35.341+0100,10 days 11:27:52.102000
+CSD-8275,-1,Outlier (Noise),N/A (Outlier),CSD-8275,2025-07-05T10:12:13.545+0100,1 days 23:47:38.609000
+CSD-8274,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8274,2025-07-04T16:47:53.926+0100,9 days 18:20:44.553000
+CSD-8271,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8271,2025-07-04T12:12:39.259+0100,30 days 22:37:56.173000
+CSD-8269,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8269,2025-07-04T04:49:36.037+0100,0 days 05:28:27.347000
+CSD-8268,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8268,2025-07-03T15:00:54.671+0100,0 days 00:12:05.736000
+CSD-8267,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8267,2025-07-03T14:12:39.757+0100,0 days 03:00:33.993000
+CSD-8266,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8266,2025-07-03T12:55:32.281+0100,0 days 00:12:38.695000
+CSD-8265,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8265,2025-07-03T09:54:15.125+0100,0 days 06:31:33.440000
+CSD-8264,-1,Outlier (Noise),N/A (Outlier),CSD-8264,2025-07-02T16:54:05.706+0100,0 days 03:28:35.766000
+CSD-8263,-1,Outlier (Noise),N/A (Outlier),CSD-8263,2025-07-02T16:14:26.606+0100,0 days 01:11:58.818000
+CSD-8262,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8262,2025-07-02T16:10:19.988+0100,0 days 22:51:37.664000
+CSD-8260,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8260,2025-07-02T14:00:57.524+0100,1 days 00:09:22.786000
+CSD-8259,-1,Outlier (Noise),N/A (Outlier),CSD-8259,2025-07-02T12:56:05.574+0100,0 days 00:43:52.315000
+CSD-8255,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8255,2025-07-01T16:52:54.693+0100,5 days 18:08:21.637000
+CSD-8254,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8254,2025-07-01T16:13:35.091+0100,0 days 19:04:01.908000
+CSD-8252,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8252,2025-07-01T15:34:47.565+0100,0 days 00:41:07.794000
+CSD-8251,-1,Outlier (Noise),N/A (Outlier),CSD-8251,2025-07-01T10:43:27.438+0100,0 days 01:14:59.582000
+CSD-8250,-1,Outlier (Noise),N/A (Outlier),CSD-8250,2025-06-30T19:23:03.819+0100,0 days 01:51:10.115000
+CSD-8249,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8249,2025-06-30T16:19:34.975+0100,0 days 00:34:44.453000
+CSD-8247,-1,Outlier (Noise),N/A (Outlier),CSD-8247,2025-06-30T15:15:32.487+0100,0 days 01:31:07.977000
+CSD-8246,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8246,2025-06-30T12:57:34.436+0100,0 days 00:02:12.778000
+CSD-8245,-1,Outlier (Noise),N/A (Outlier),CSD-8245,2025-06-30T11:58:29.851+0100,0 days 04:54:17.551000
+CSD-8244,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8244,2025-06-30T10:39:22.506+0100,0 days 00:42:04.342000
+CSD-8243,-1,Outlier (Noise),N/A (Outlier),CSD-8243,2025-06-27T17:25:30.533+0100,0 days 01:54:40.099000
+CSD-8242,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8242,2025-06-27T12:36:53.672+0100,3 days 04:16:18.479000
+CSD-8241,-1,Outlier (Noise),N/A (Outlier),CSD-8241,2025-06-27T01:03:00.841+0100,6 days 10:14:39.055000
+CSD-8240,-1,Outlier (Noise),N/A (Outlier),CSD-8240,2025-06-26T17:22:17.101+0100,3 days 23:21:34.873000
+CSD-8239,12,Production Patching Issues,Infrastructure/Security,CSD-8239,2025-06-26T13:57:33.790+0100,0 days 04:09:50.721000
+CSD-8238,-1,Outlier (Noise),N/A (Outlier),CSD-8238,2025-06-26T13:52:36.822+0100,1 days 03:40:33.538000
+CSD-8236,-1,Outlier (Noise),N/A (Outlier),CSD-8236,2025-06-26T09:19:01.449+0100,7 days 02:27:14.454000
+CSD-8233,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8233,2025-06-26T06:39:14.945+0100,0 days 03:11:06.213000
+CSD-8232,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8232,2025-06-25T22:21:16.557+0100,0 days 11:26:00.188000
+CSD-8229,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8229,2025-06-24T16:06:13.608+0100,2 days 01:44:48.571000
+CSD-8228,-1,Outlier (Noise),N/A (Outlier),CSD-8228,2025-06-24T14:16:45.503+0100,1 days 03:58:56.771000
+CSD-8227,-1,Outlier (Noise),N/A (Outlier),CSD-8227,2025-06-24T09:55:16.531+0100,0 days 06:07:06.727000
+CSD-8226,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8226,2025-06-24T09:07:36.478+0100,0 days 00:42:26.306000
+CSD-8225,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8225,2025-06-24T07:49:15.741+0100,0 days 02:23:47.634000
+CSD-8224,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8224,2025-06-23T20:15:07.055+0100,0 days 00:22:18.357000
+CSD-8222,-1,Outlier (Noise),N/A (Outlier),CSD-8222,2025-06-23T15:47:30.370+0100,1 days 00:54:49.420000
+CSD-8220,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8220,2025-06-23T15:26:25.892+0100,0 days 00:04:07.208000
+CSD-8208,11,SSL Certificate Expiration,Infrastructure/Security,CSD-8208,2025-06-20T16:35:31.981+0100,13 days 22:40:05.618000
+CSD-8205,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8205,2025-06-20T13:55:28.942+0100,0 days 02:39:08.356000
+CSD-8203,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8203,2025-06-20T12:38:34.348+0100,0 days 04:21:27.661000
+CSD-8199,-1,Outlier (Noise),N/A (Outlier),CSD-8199,2025-06-19T16:08:08.993+0100,0 days 00:42:31.149000
+CSD-8197,-1,Outlier (Noise),N/A (Outlier),CSD-8197,2025-06-19T02:54:32.481+0100,0 days 06:31:18.593000
+CSD-8196,-1,Outlier (Noise),N/A (Outlier),CSD-8196,2025-06-18T18:50:14.331+0100,4 days 23:36:00.002000
+CSD-8195,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8195,2025-06-18T17:50:56.291+0100,8 days 00:25:04.791000
+CSD-8194,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8194,2025-06-18T15:36:44.006+0100,19 days 04:54:56.892000
+CSD-8192,8,Template Import Errors,Internal Platform/Connector Bug,CSD-8192,2025-06-18T10:43:45.349+0100,0 days 02:28:51.242000
+CSD-8191,-1,Outlier (Noise),N/A (Outlier),CSD-8191,2025-06-18T10:42:49.897+0100,8 days 02:48:40.376000
+CSD-8190,-1,Outlier (Noise),N/A (Outlier),CSD-8190,2025-06-18T09:56:11.122+0100,0 days 03:38:23.733000
+CSD-8189,-1,Outlier (Noise),N/A (Outlier),CSD-8189,2025-06-18T02:58:44.068+0100,0 days 00:15:18.748000
+CSD-8188,8,Template Import Errors,Internal Platform/Connector Bug,CSD-8188,2025-06-17T23:07:38.422+0100,0 days 12:02:39.520000
+CSD-8187,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8187,2025-06-17T22:02:35.595+0100,0 days 18:58:41.851000
+CSD-8186,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8186,2025-06-17T20:23:09.569+0100,1 days 01:46:41.062000
+CSD-8183,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8183,2025-06-17T10:29:45.249+0100,0 days 00:12:51.169000
+CSD-8182,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8182,2025-06-17T09:26:31.474+0100,0 days 00:23:50.029000
+CSD-8180,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8180,2025-06-16T10:39:44.707+0100,0 days 01:14:27.070000
+CSD-8179,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8179,2025-06-13T22:07:12.863+0100,23 days 12:12:39.070000
+CSD-8178,-1,Outlier (Noise),N/A (Outlier),CSD-8178,2025-06-13T15:57:49.827+0100,0 days 01:07:27.123000
+CSD-8177,-1,Outlier (Noise),N/A (Outlier),CSD-8177,2025-06-13T15:52:55.197+0100,0 days 00:01:25.046000
+CSD-8171,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8171,2025-06-13T12:03:24.338+0100,83 days 22:33:00.512000
+CSD-8170,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8170,2025-06-12T21:47:09.051+0100,0 days 17:05:59.622000
+CSD-8169,9,IP Whitelisting Issues,Infrastructure/Security,CSD-8169,2025-06-12T15:49:31.734+0100,0 days 00:32:41.778000
+CSD-8168,-1,Outlier (Noise),N/A (Outlier),CSD-8168,2025-06-12T12:33:21.236+0100,0 days 04:29:32.132000
+CSD-8167,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8167,2025-06-12T12:11:52.120+0100,0 days 01:30:16.045000
+CSD-8166,-1,Outlier (Noise),N/A (Outlier),CSD-8166,2025-06-12T04:40:35.282+0100,5 days 02:56:04.583000
+CSD-8165,11,SSL Certificate Expiration,Infrastructure/Security,CSD-8165,2025-06-11T19:02:38.047+0100,0 days 22:15:59.203000
+CSD-8159,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8159,2025-06-11T15:55:32.300+0100,0 days 05:04:11.289000
+CSD-8158,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8158,2025-06-11T15:49:43.215+0100,0 days 17:30:43.219000
+CSD-8157,-1,Outlier (Noise),N/A (Outlier),CSD-8157,2025-06-11T15:30:44.822+0100,1 days 21:03:54.664000
+CSD-8156,-1,Outlier (Noise),N/A (Outlier),CSD-8156,2025-06-11T14:22:24.729+0100,14 days 21:57:04.856000
+CSD-8155,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8155,2025-06-11T13:42:38.672+0100,6 days 01:19:48.161000
+CSD-8154,-1,Outlier (Noise),N/A (Outlier),CSD-8154,2025-06-11T11:02:30.627+0100,0 days 00:56:38.336000
+CSD-8152,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8152,2025-06-11T09:49:31.134+0100,0 days 00:44:03.500000
+CSD-8151,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8151,2025-06-11T07:43:39.912+0100,26 days 07:35:15.203000
+CSD-8149,-1,Outlier (Noise),N/A (Outlier),CSD-8149,2025-06-10T17:28:33.241+0100,5 days 21:22:05.466000
+CSD-8148,-1,Outlier (Noise),N/A (Outlier),CSD-8148,2025-06-10T13:40:51.947+0100,0 days 00:17:48.537000
+CSD-8147,-1,Outlier (Noise),N/A (Outlier),CSD-8147,2025-06-10T13:01:02.132+0100,0 days 00:43:01.095000
+CSD-8146,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8146,2025-06-10T11:06:31.950+0100,0 days 01:13:54.716000
+CSD-8145,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8145,2025-06-10T09:44:04.247+0100,0 days 07:14:37.611000
+CSD-8144,7,API Rate Limiting,External API/System Issue,CSD-8144,2025-06-10T00:45:31.135+0100,0 days 09:16:49.800000
+CSD-8141,-1,Outlier (Noise),N/A (Outlier),CSD-8141,2025-06-09T17:53:32.602+0100,8 days 20:17:26.879000
+CSD-8140,-1,Outlier (Noise),N/A (Outlier),CSD-8140,2025-06-09T17:16:24.515+0100,0 days 00:00:25.104000
+CSD-8139,-1,Outlier (Noise),N/A (Outlier),CSD-8139,2025-06-09T14:09:20.483+0100,0 days 00:11:59.765000
+CSD-8138,-1,Outlier (Noise),N/A (Outlier),CSD-8138,2025-06-09T12:55:13.101+0100,7 days 04:36:26.217000
+CSD-8137,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8137,2025-06-09T12:50:54.769+0100,7 days 01:08:07.674000
+CSD-8136,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8136,2025-06-09T12:44:52.321+0100,28 days 00:11:40.430000
+CSD-8134,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8134,2025-06-09T10:47:40.096+0100,9 days 05:22:50.976000
+CSD-8132,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8132,2025-06-09T08:16:44.241+0100,0 days 08:00:48.860000
+CSD-8131,-1,Outlier (Noise),N/A (Outlier),CSD-8131,2025-06-06T15:13:58.973+0100,0 days 00:18:55.817000
+CSD-8129,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8129,2025-06-06T12:23:54.128+0100,0 days 00:15:12.758000
+CSD-8124,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8124,2025-06-05T16:59:12.209+0100,0 days 03:46:53.528000
+CSD-8123,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8123,2025-06-05T14:43:10.261+0100,0 days 00:19:28.231000
+CSD-8122,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8122,2025-06-05T11:22:14.703+0100,21 days 00:47:09.487000
+CSD-8121,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8121,2025-06-05T09:16:41.122+0100,0 days 04:13:37.180000
+CSD-8120,8,Template Import Errors,Internal Platform/Connector Bug,CSD-8120,2025-06-04T19:57:32.025+0100,11 days 20:18:56.350000
+CSD-8119,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8119,2025-06-04T18:52:13.851+0100,0 days 20:16:21.938000
+CSD-8117,-1,Outlier (Noise),N/A (Outlier),CSD-8117,2025-06-04T15:57:07.918+0100,0 days 00:53:45.891000
+CSD-8115,-1,Outlier (Noise),N/A (Outlier),CSD-8115,2025-06-04T14:05:26.131+0100,0 days 00:54:02.391000
+CSD-8114,-1,Outlier (Noise),N/A (Outlier),CSD-8114,2025-06-04T13:07:08.567+0100,0 days 00:42:44.794000
+CSD-8111,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8111,2025-06-04T09:31:39.916+0100,0 days 01:13:18.273000
+CSD-8109,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8109,2025-06-03T16:30:24.099+0100,0 days 00:17:14.318000
+CSD-8108,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8108,2025-06-03T15:54:55.244+0100,22 days 20:21:30.719000
+CSD-8100,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8100,2025-06-02T14:16:50.923+0100,2 days 21:32:57.888000
+CSD-8098,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8098,2025-06-02T12:36:46.289+0100,0 days 00:01:48.878000
+CSD-8097,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8097,2025-06-02T10:55:05.728+0100,0 days 00:01:24.286000
+CSD-8095,-1,Outlier (Noise),N/A (Outlier),CSD-8095,2025-05-30T15:35:46.962+0100,0 days 00:00:26.710000
+CSD-8093,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8093,2025-05-30T13:39:35.313+0100,251 days 02:10:15.045000
+CSD-8091,-1,Outlier (Noise),N/A (Outlier),CSD-8091,2025-05-30T03:51:36.665+0100,0 days 05:32:09.287000
+CSD-8089,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8089,2025-05-29T18:42:00.173+0100,3 days 20:03:05.933000
+CSD-8088,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8088,2025-05-29T18:01:48.643+0100,0 days 01:00:23.411000
+CSD-8087,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-8087,2025-05-29T17:56:19.739+0100,0 days 18:35:55.422000
+CSD-8086,12,Production Patching Issues,Infrastructure/Security,CSD-8086,2025-05-29T15:36:56.016+0100,0 days 01:20:31.160000
+CSD-8085,-1,Outlier (Noise),N/A (Outlier),CSD-8085,2025-05-29T15:36:36.683+0100,0 days 00:00:57.785000
+CSD-8083,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8083,2025-05-29T12:44:35.870+0100,0 days 03:54:11.004000
+CSD-8082,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8082,2025-05-29T11:25:49.901+0100,6 days 03:56:35.007000
+CSD-8080,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8080,2025-05-28T11:35:00.292+0100,0 days 00:35:32.186000
+CSD-8079,-1,Outlier (Noise),N/A (Outlier),CSD-8079,2025-05-28T10:31:29.976+0100,0 days 00:17:27.978000
+CSD-8078,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8078,2025-05-28T09:04:20.269+0100,0 days 06:10:13.155000
+CSD-8077,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8077,2025-05-28T06:35:39.171+0100,0 days 03:55:16.551000
+CSD-8076,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8076,2025-05-28T04:51:31.235+0100,0 days 05:03:35.106000
+CSD-8075,-1,Outlier (Noise),N/A (Outlier),CSD-8075,2025-05-28T01:06:19.132+0100,0 days 10:18:15.925000
+CSD-8072,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8072,2025-05-27T14:07:50.227+0100,28 days 23:51:02.943000
+CSD-8070,9,IP Whitelisting Issues,Infrastructure/Security,CSD-8070,2025-05-27T09:57:58.461+0100,0 days 02:47:14.357000
+CSD-8068,-1,Outlier (Noise),N/A (Outlier),CSD-8068,2025-05-26T15:15:32.696+0100,0 days 23:35:05.193000
+CSD-8067,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8067,2025-05-26T11:12:06.475+0100,0 days 00:09:33.773000
+CSD-8064,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8064,2025-05-26T08:58:04.576+0100,0 days 00:59:04.497000
+CSD-8063,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8063,2025-05-23T21:56:12.037+0100,4 days 17:05:39.894000
+CSD-8062,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8062,2025-05-23T18:23:26.822+0100,0 days 02:10:13.775000
+CSD-8061,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8061,2025-05-23T09:46:23.573+0100,0 days 05:51:20.058000
+CSD-8058,3,FTP File Processing,Internal Platform/Connector Bug,CSD-8058,2025-05-22T20:58:07.010+0100,0 days 18:16:15.097000
+CSD-8057,7,API Rate Limiting,External API/System Issue,CSD-8057,2025-05-22T18:30:04.814+0100,4 days 22:08:05.174000
+CSD-8054,-1,Outlier (Noise),N/A (Outlier),CSD-8054,2025-05-22T13:56:33.218+0100,0 days 01:07:48.563000
+CSD-8053,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8053,2025-05-22T12:44:57.407+0100,0 days 03:08:18.785000
+CSD-8051,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8051,2025-05-22T09:31:48.026+0100,106 days 00:57:28.713000
+CSD-8050,-1,Outlier (Noise),N/A (Outlier),CSD-8050,2025-05-22T08:51:34.150+0100,35 days 07:40:34.050000
+CSD-8049,-1,Outlier (Noise),N/A (Outlier),CSD-8049,2025-05-22T05:06:35.558+0100,15 days 15:35:49.656000
+CSD-8048,9,IP Whitelisting Issues,Infrastructure/Security,CSD-8048,2025-05-21T22:02:55.794+0100,0 days 14:18:44.719000
+CSD-8047,-1,Outlier (Noise),N/A (Outlier),CSD-8047,2025-05-21T15:50:32.318+0100,0 days 01:02:46.431000
+CSD-8042,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8042,2025-05-21T09:38:39.762+0100,0 days 01:46:17.893000
+CSD-8040,-1,Outlier (Noise),N/A (Outlier),CSD-8040,2025-05-20T15:18:01.828+0100,35 days 22:22:05.075000
+CSD-8039,-1,Outlier (Noise),N/A (Outlier),CSD-8039,2025-05-20T14:32:26.938+0100,7 days 23:55:50.195000
+CSD-8038,-1,Outlier (Noise),N/A (Outlier),CSD-8038,2025-05-20T14:05:03.891+0100,9 days 02:52:03.353000
+CSD-8037,7,API Rate Limiting,External API/System Issue,CSD-8037,2025-05-20T13:54:05.962+0100,0 days 01:04:04.521000
+CSD-8036,-1,Outlier (Noise),N/A (Outlier),CSD-8036,2025-05-20T13:51:16.545+0100,0 days 00:54:51.922000
+CSD-8035,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-8035,2025-05-20T12:17:35.559+0100,0 days 00:12:43.787000
+CSD-8034,-1,Outlier (Noise),N/A (Outlier),CSD-8034,2025-05-20T12:08:13.378+0100,3 days 03:38:57.453000
+CSD-8030,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-8030,2025-05-20T07:35:02.547+0100,0 days 04:59:04.667000
+CSD-8027,7,API Rate Limiting,External API/System Issue,CSD-8027,2025-05-19T15:07:30.736+0100,4 days 04:04:47.851000
+CSD-8025,0,Invalid API Parameters,Integration Design/Logic Error,CSD-8025,2025-05-19T11:19:01.191+0100,0 days 00:12:38.649000
+CSD-8024,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-8024,2025-05-16T20:48:07.571+0100,20 days 23:54:46.821000
+CSD-8023,7,API Rate Limiting,External API/System Issue,CSD-8023,2025-05-16T17:53:00.520+0100,7 days 02:00:14.840000
+CSD-8022,7,API Rate Limiting,External API/System Issue,CSD-8022,2025-05-16T17:19:01.434+0100,6 days 17:20:29.352000
+CSD-8015,-1,Outlier (Noise),N/A (Outlier),CSD-8015,2025-05-16T08:36:16.346+0100,0 days 02:16:39.758000
+CSD-8014,-1,Outlier (Noise),N/A (Outlier),CSD-8014,2025-05-16T08:31:48.453+0100,5 days 04:22:19.606000
+CSD-8012,-1,Outlier (Noise),N/A (Outlier),CSD-8012,2025-05-15T17:26:21.632+0100,62 days 20:29:27.816000
+CSD-8011,-1,Outlier (Noise),N/A (Outlier),CSD-8011,2025-05-15T16:21:48.952+0100,0 days 00:54:33.687000
+CSD-8004,-1,Outlier (Noise),N/A (Outlier),CSD-8004,2025-05-15T10:43:25.447+0100,0 days 00:48:29.588000
+CSD-8003,-1,Outlier (Noise),N/A (Outlier),CSD-8003,2025-05-15T09:30:08.570+0100,0 days 05:28:34.830000
+CSD-8001,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-8001,2025-05-14T23:03:29.362+0100,0 days 10:37:15.546000
+CSD-7999,-1,Outlier (Noise),N/A (Outlier),CSD-7999,2025-05-14T17:53:44.291+0100,0 days 02:10:58.528000
+CSD-7996,-1,Outlier (Noise),N/A (Outlier),CSD-7996,2025-05-14T14:53:11.851+0100,0 days 02:26:29.293000
+CSD-7995,-1,Outlier (Noise),N/A (Outlier),CSD-7995,2025-05-14T14:46:32.279+0100,267 days 01:02:57.857000
+CSD-7993,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7993,2025-05-14T09:38:50.478+0100,2 days 01:22:03.619000
+CSD-7992,-1,Outlier (Noise),N/A (Outlier),CSD-7992,2025-05-14T07:22:52.266+0100,9 days 06:41:34.752000
+CSD-7991,-1,Outlier (Noise),N/A (Outlier),CSD-7991,2025-05-14T00:25:19.921+0100,1 days 17:07:34.520000
+CSD-7990,-1,Outlier (Noise),N/A (Outlier),CSD-7990,2025-05-13T23:45:42.763+0100,0 days 10:34:25.744000
+CSD-7989,9,IP Whitelisting Issues,Infrastructure/Security,CSD-7989,2025-05-13T19:15:14.215+0100,0 days 14:30:31.242000
+CSD-7988,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7988,2025-05-13T14:14:49.137+0100,0 days 00:15:36.524000
+CSD-7985,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7985,2025-05-13T08:35:03.226+0100,0 days 03:10:13.050000
+CSD-7984,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7984,2025-05-13T04:52:35.712+0100,2 days 10:31:01.324000
+CSD-7983,9,IP Whitelisting Issues,Infrastructure/Security,CSD-7983,2025-05-12T16:18:52.904+0100,0 days 00:33:58.569000
+CSD-7982,-1,Outlier (Noise),N/A (Outlier),CSD-7982,2025-05-12T15:42:10.603+0100,0 days 01:05:10.499000
+CSD-7981,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7981,2025-05-12T14:16:35.216+0100,10 days 06:27:17.315000
+CSD-7980,-1,Outlier (Noise),N/A (Outlier),CSD-7980,2025-05-12T12:11:00.817+0100,0 days 00:34:59.512000
+CSD-7979,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7979,2025-05-12T09:49:53.398+0100,0 days 00:15:39.836000
+CSD-7978,11,SSL Certificate Expiration,Infrastructure/Security,CSD-7978,2025-05-09T15:35:04.325+0100,2 days 22:34:40.027000
+CSD-7976,-1,Outlier (Noise),N/A (Outlier),CSD-7976,2025-05-09T13:44:56.311+0100,5 days 00:39:39.972000
+CSD-7974,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7974,2025-05-09T01:50:50.667+0100,0 days 10:30:01.772000
+CSD-7973,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7973,2025-05-09T00:42:21.002+0100,0 days 10:18:19.970000
+CSD-7972,-1,Outlier (Noise),N/A (Outlier),CSD-7972,2025-05-08T21:44:35.897+0100,0 days 14:20:13.381000
+CSD-7971,-1,Outlier (Noise),N/A (Outlier),CSD-7971,2025-05-08T19:30:33.096+0100,0 days 00:50:28.794000
+CSD-7970,-1,Outlier (Noise),N/A (Outlier),CSD-7970,2025-05-08T18:58:09.155+0100,0 days 15:26:45.347000
+CSD-7969,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7969,2025-05-08T18:24:24.886+0100,6 days 17:56:45.400000
+CSD-7968,7,API Rate Limiting,External API/System Issue,CSD-7968,2025-05-08T18:11:19.150+0100,8 days 05:59:22.259000
+CSD-7966,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7966,2025-05-08T15:43:10.146+0100,0 days 02:20:06.927000
+CSD-7963,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7963,2025-05-08T10:14:09.086+0100,0 days 04:09:13.515000
+CSD-7962,-1,Outlier (Noise),N/A (Outlier),CSD-7962,2025-05-08T09:32:32.377+0100,0 days 04:00:23.397000
+CSD-7961,-1,Outlier (Noise),N/A (Outlier),CSD-7961,2025-05-08T08:04:30.043+0100,36 days 09:07:44.947000
+CSD-7959,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7959,2025-05-07T20:17:02.821+0100,4 days 23:07:39.229000
+CSD-7955,-1,Outlier (Noise),N/A (Outlier),CSD-7955,2025-05-07T14:39:16.694+0100,26 days 19:33:09.540000
+CSD-7954,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7954,2025-05-07T11:02:41.439+0100,0 days 01:13:50.085000
+CSD-7953,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7953,2025-05-07T10:54:35.008+0100,0 days 00:37:09.193000
+CSD-7952,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7952,2025-05-07T09:51:44.276+0100,22 days 00:23:33.383000
+CSD-7951,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7951,2025-05-07T09:34:31.315+0100,62 days 04:12:39.199000
+CSD-7949,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7949,2025-05-06T23:44:31.319+0100,1 days 20:12:23.631000
+CSD-7948,-1,Outlier (Noise),N/A (Outlier),CSD-7948,2025-05-06T22:15:25.324+0100,0 days 11:41:51.189000
+CSD-7947,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7947,2025-05-06T21:17:17.189+0100,0 days 12:35:32.629000
+CSD-7938,-1,Outlier (Noise),N/A (Outlier),CSD-7938,2025-05-06T11:47:14.249+0100,1 days 08:20:47.402000
+CSD-7937,7,API Rate Limiting,External API/System Issue,CSD-7937,2025-05-06T09:45:00.745+0100,9 days 02:49:19.568000
+CSD-7935,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7935,2025-05-06T02:39:11.534+0100,7 days 08:12:37.201000
+CSD-7934,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7934,2025-05-05T16:52:57.087+0100,0 days 19:57:20.338000
+CSD-7932,7,API Rate Limiting,External API/System Issue,CSD-7932,2025-05-05T14:36:31.788+0100,0 days 21:37:51.213000
+CSD-7931,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7931,2025-05-05T13:43:36.768+0100,13 days 19:34:51.573000
+CSD-7930,-1,Outlier (Noise),N/A (Outlier),CSD-7930,2025-05-05T06:25:11.172+0100,1 days 04:59:39.095000
+CSD-7929,-1,Outlier (Noise),N/A (Outlier),CSD-7929,2025-05-05T05:43:48.441+0100,1 days 05:34:13.889000
+CSD-7927,-1,Outlier (Noise),N/A (Outlier),CSD-7927,2025-05-02T14:32:21.737+0100,3 days 20:28:54.763000
+CSD-7926,-1,Outlier (Noise),N/A (Outlier),CSD-7926,2025-05-02T12:48:32.329+0100,9 days 20:27:09.322000
+CSD-7925,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7925,2025-05-02T09:20:23.157+0100,0 days 02:13:02.584000
+CSD-7924,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7924,2025-05-02T09:07:22.033+0100,11 days 07:31:40.546000
+CSD-7923,-1,Outlier (Noise),N/A (Outlier),CSD-7923,2025-05-02T08:34:08.559+0100,0 days 02:59:26.880000
+CSD-7922,9,IP Whitelisting Issues,Infrastructure/Security,CSD-7922,2025-05-01T20:22:56.878+0100,6 days 23:53:45.051000
+CSD-7919,-1,Outlier (Noise),N/A (Outlier),CSD-7919,2025-05-01T15:15:43.498+0100,6 days 04:58:34.356000
+CSD-7917,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7917,2025-04-30T22:51:38.720+0100,0 days 11:28:51.900000
+CSD-7916,-1,Outlier (Noise),N/A (Outlier),CSD-7916,2025-04-30T16:25:34.639+0100,33 days 17:46:21.065000
+CSD-7915,-1,Outlier (Noise),N/A (Outlier),CSD-7915,2025-04-30T13:47:18.414+0100,0 days 01:07:55.183000
+CSD-7914,-1,Outlier (Noise),N/A (Outlier),CSD-7914,2025-04-30T12:42:22.662+0100,6 days 20:50:40.045000
+CSD-7913,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7913,2025-04-30T11:29:00.680+0100,0 days 03:08:35.365000
+CSD-7910,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7910,2025-04-29T21:23:57.714+0100,0 days 17:02:24.537000
+CSD-7908,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7908,2025-04-29T17:21:13.470+0100,0 days 20:40:10.033000
+CSD-7907,-1,Outlier (Noise),N/A (Outlier),CSD-7907,2025-04-29T16:35:36.777+0100,0 days 00:09:57.675000
+CSD-7906,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7906,2025-04-29T15:18:35.152+0100,29 days 18:50:12.763000
+CSD-7904,-1,Outlier (Noise),N/A (Outlier),CSD-7904,2025-04-29T10:01:08.859+0100,0 days 03:03:52.735000
+CSD-7901,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7901,2025-04-28T16:31:24.919+0100,9 days 04:21:07.939000
+CSD-7900,-1,Outlier (Noise),N/A (Outlier),CSD-7900,2025-04-28T15:43:36.428+0100,0 days 00:55:20.484000
+CSD-7896,-1,Outlier (Noise),N/A (Outlier),CSD-7896,2025-04-28T09:06:52.571+0100,2 days 06:19:10.931000
+CSD-7890,9,IP Whitelisting Issues,Infrastructure/Security,CSD-7890,2025-04-24T16:03:27.339+0100,0 days 01:18:06.040000
+CSD-7888,-1,Outlier (Noise),N/A (Outlier),CSD-7888,2025-04-24T15:50:31.099+0100,19 days 22:25:25.206000
+CSD-7887,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7887,2025-04-24T14:39:56.770+0100,0 days 00:00:11.571000
+CSD-7885,-1,Outlier (Noise),N/A (Outlier),CSD-7885,2025-04-24T13:49:01.483+0100,0 days 01:24:54.784000
+CSD-7884,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7884,2025-04-24T12:14:49.864+0100,1 days 00:09:50.167000
+CSD-7879,-1,Outlier (Noise),N/A (Outlier),CSD-7879,2025-04-23T15:51:35.604+0100,6 days 23:40:22.635000
+CSD-7878,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7878,2025-04-23T15:20:17.862+0100,14 days 00:53:47.480000
+CSD-7876,-1,Outlier (Noise),N/A (Outlier),CSD-7876,2025-04-23T14:44:48.515+0100,0 days 07:19:24.487000
+CSD-7875,-1,Outlier (Noise),N/A (Outlier),CSD-7875,2025-04-23T13:34:19.402+0100,8 days 20:03:08.488000
+CSD-7874,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7874,2025-04-23T09:35:36.078+0100,0 days 00:49:07.818000
+CSD-7873,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7873,2025-04-23T08:01:42.438+0100,0 days 04:29:34.890000
+CSD-7872,-1,Outlier (Noise),N/A (Outlier),CSD-7872,2025-04-23T07:34:57.245+0100,2 days 03:35:32.658000
+CSD-7871,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7871,2025-04-23T06:29:38.463+0100,0 days 05:54:08.237000
+CSD-7869,-1,Outlier (Noise),N/A (Outlier),CSD-7869,2025-04-22T19:18:43.926+0100,14 days 20:30:53.757000
+CSD-7868,-1,Outlier (Noise),N/A (Outlier),CSD-7868,2025-04-22T17:15:58.025+0100,2 days 16:13:03.273000
+CSD-7867,-1,Outlier (Noise),N/A (Outlier),CSD-7867,2025-04-22T14:54:38.370+0100,0 days 00:59:09.743000
+CSD-7864,-1,Outlier (Noise),N/A (Outlier),CSD-7864,2025-04-22T10:52:32.978+0100,0 days 00:19:59.347000
+CSD-7863,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7863,2025-04-22T10:31:41.363+0100,0 days 00:34:12.239000
+CSD-7862,-1,Outlier (Noise),N/A (Outlier),CSD-7862,2025-04-22T08:43:16.012+0100,0 days 02:13:31.661000
+CSD-7861,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7861,2025-04-21T18:44:47.227+0100,0 days 16:01:33.390000
+CSD-7860,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7860,2025-04-21T16:42:05.097+0100,0 days 17:59:27.296000
+CSD-7859,7,API Rate Limiting,External API/System Issue,CSD-7859,2025-04-21T16:22:59.996+0100,1 days 05:52:17.666000
+CSD-7858,-1,Outlier (Noise),N/A (Outlier),CSD-7858,2025-04-21T14:34:56.388+0100,0 days 18:32:49.172000
+CSD-7857,-1,Outlier (Noise),N/A (Outlier),CSD-7857,2025-04-21T08:07:51.960+0100,1 days 21:25:53.327000
+CSD-7855,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7855,2025-04-18T13:53:12.443+0100,0 days 02:05:41.600000
+CSD-7852,-1,Outlier (Noise),N/A (Outlier),CSD-7852,2025-04-17T15:42:38.509+0100,5 days 01:30:54.021000
+CSD-7849,-1,Outlier (Noise),N/A (Outlier),CSD-7849,2025-04-17T13:09:51.030+0100,6 days 03:41:55.266000
+CSD-7845,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7845,2025-04-17T09:44:16.119+0100,0 days 01:54:56.535000
+CSD-7844,-1,Outlier (Noise),N/A (Outlier),CSD-7844,2025-04-17T01:39:10.534+0100,26 days 10:25:38.236000
+CSD-7843,-1,Outlier (Noise),N/A (Outlier),CSD-7843,2025-04-16T23:23:32.791+0100,21 days 20:19:52.607000
+CSD-7841,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7841,2025-04-16T16:58:12.796+0100,0 days 00:55:27.016000
+CSD-7840,-1,Outlier (Noise),N/A (Outlier),CSD-7840,2025-04-16T13:59:35.321+0100,0 days 00:00:38.142000
+CSD-7839,-1,Outlier (Noise),N/A (Outlier),CSD-7839,2025-04-16T13:25:35.114+0100,0 days 02:30:18.694000
+CSD-7837,-1,Outlier (Noise),N/A (Outlier),CSD-7837,2025-04-16T09:28:40.227+0100,0 days 00:55:45.833000
+CSD-7835,-1,Outlier (Noise),N/A (Outlier),CSD-7835,2025-04-16T04:57:43.777+0100,27 days 08:43:31.671000
+CSD-7834,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7834,2025-04-16T04:54:37.563+0100,0 days 07:08:20.919000
+CSD-7833,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7833,2025-04-15T23:16:22.897+0100,48 days 10:53:44.143000
+CSD-7832,-1,Outlier (Noise),N/A (Outlier),CSD-7832,2025-04-15T20:16:07.194+0100,0 days 00:45:08.254000
+CSD-7831,-1,Outlier (Noise),N/A (Outlier),CSD-7831,2025-04-15T16:01:47.269+0100,0 days 00:29:25.285000
+CSD-7830,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7830,2025-04-15T08:54:45.823+0100,51 days 03:23:37.615000
+CSD-7828,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7828,2025-04-15T00:06:01.320+0100,49 days 10:01:16.141000
+CSD-7827,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7827,2025-04-14T17:44:35.549+0100,0 days 23:22:49.794000
+CSD-7824,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7824,2025-04-14T14:51:30.639+0100,0 days 00:38:45.528000
+CSD-7823,-1,Outlier (Noise),N/A (Outlier),CSD-7823,2025-04-14T14:16:14.540+0100,8 days 23:58:52.247000
+CSD-7822,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7822,2025-04-14T13:26:42.975+0100,0 days 23:08:58.115000
+CSD-7821,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7821,2025-04-14T11:38:23.586+0100,0 days 01:19:37.012000
+CSD-7817,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7817,2025-04-11T20:13:23.918+0100,56 days 00:29:53.598000
+CSD-7816,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7816,2025-04-11T18:18:48.596+0100,2 days 18:36:51.089000
+CSD-7814,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7814,2025-04-11T15:52:01.761+0100,0 days 02:35:30.109000
+CSD-7811,-1,Outlier (Noise),N/A (Outlier),CSD-7811,2025-04-11T11:45:57.740+0100,33 days 00:27:15.001000
+CSD-7810,-1,Outlier (Noise),N/A (Outlier),CSD-7810,2025-04-11T11:15:29.532+0100,27 days 22:22:45.184000
+CSD-7808,-1,Outlier (Noise),N/A (Outlier),CSD-7808,2025-04-11T09:30:01.944+0100,0 days 00:26:11.056000
+CSD-7805,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7805,2025-04-10T16:18:55.161+0100,13 days 20:02:34.342000
+CSD-7803,-1,Outlier (Noise),N/A (Outlier),CSD-7803,2025-04-10T09:28:59.486+0100,0 days 00:46:43.034000
+CSD-7802,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7802,2025-04-10T00:55:37.802+0100,4 days 07:23:07.126000
+CSD-7801,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7801,2025-04-09T20:39:41.555+0100,0 days 00:19:29.901000
+CSD-7800,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7800,2025-04-09T12:59:05.519+0100,0 days 01:34:58.180000
+CSD-7796,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7796,2025-04-08T18:05:00.501+0100,0 days 21:19:43.596000
+CSD-7795,-1,Outlier (Noise),N/A (Outlier),CSD-7795,2025-04-08T18:03:12.325+0100,0 days 22:24:13.035000
+CSD-7794,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7794,2025-04-08T18:00:31.725+0100,7 days 01:25:14.818000
+CSD-7793,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7793,2025-04-08T16:08:12.322+0100,69 days 00:04:27.638000
+CSD-7791,-1,Outlier (Noise),N/A (Outlier),CSD-7791,2025-04-08T11:41:36.402+0100,0 days 04:01:55.442000
+CSD-7789,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7789,2025-04-08T08:17:04.977+0100,0 days 04:02:06.752000
+CSD-7787,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7787,2025-04-07T23:55:43.724+0100,2 days 15:59:35.227000
+CSD-7786,-1,Outlier (Noise),N/A (Outlier),CSD-7786,2025-04-07T21:59:03.156+0100,0 days 12:33:38.242000
+CSD-7783,-1,Outlier (Noise),N/A (Outlier),CSD-7783,2025-04-06T16:50:30.885+0100,0 days 18:28:18.194000
+CSD-7782,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7782,2025-04-05T09:30:33.358+0100,4 days 22:25:44.641000
+CSD-7781,-1,Outlier (Noise),N/A (Outlier),CSD-7781,2025-04-05T01:46:28.959+0100,2 days 08:07:50.359000
+CSD-7780,-1,Outlier (Noise),N/A (Outlier),CSD-7780,2025-04-05T01:22:03.262+0100,2 days 09:05:52.872000
+CSD-7779,-1,Outlier (Noise),N/A (Outlier),CSD-7779,2025-04-04T16:41:56.405+0100,2 days 16:44:10.890000
+CSD-7777,-1,Outlier (Noise),N/A (Outlier),CSD-7777,2025-04-03T22:06:58.513+0100,0 days 13:55:21.657000
+CSD-7776,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7776,2025-04-03T17:30:18.074+0100,35 days 17:39:17.464000
+CSD-7774,-1,Outlier (Noise),N/A (Outlier),CSD-7774,2025-04-03T14:06:53.592+0100,36 days 00:35:31.401000
+CSD-7772,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7772,2025-04-03T07:16:39.779+0100,0 days 03:00:13.261000
+CSD-7770,-1,Outlier (Noise),N/A (Outlier),CSD-7770,2025-04-02T17:54:17.280+0100,0 days 23:16:08.467000
+CSD-7769,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7769,2025-04-02T14:52:27.827+0100,0 days 00:36:52.864000
+CSD-7766,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7766,2025-04-02T10:56:52.566+0100,0 days 00:40:03.149000
+CSD-7765,-1,Outlier (Noise),N/A (Outlier),CSD-7765,2025-04-02T09:47:03.439+0100,0 days 01:07:02.475000
+CSD-7763,-1,Outlier (Noise),N/A (Outlier),CSD-7763,2025-04-02T05:28:42.777+0100,34 days 05:03:52.538000
+CSD-7760,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7760,2025-04-01T15:41:18.227+0100,2 days 01:44:17.152000
+CSD-7759,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7759,2025-04-01T12:32:27.297+0100,0 days 00:51:00.854000
+CSD-7757,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7757,2025-04-01T12:12:42.815+0100,0 days 01:07:33.774000
+CSD-7756,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7756,2025-04-01T12:02:39.650+0100,13 days 22:49:24.842000
+CSD-7754,-1,Outlier (Noise),N/A (Outlier),CSD-7754,2025-04-01T04:28:41.811+0100,0 days 09:37:44.905000
+CSD-7751,-1,Outlier (Noise),N/A (Outlier),CSD-7751,2025-03-31T13:34:42.651+0100,9 days 01:49:48.783000
+CSD-7748,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7748,2025-03-29T18:44:56.277+0000,44 days 17:51:56.115000
+CSD-7747,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7747,2025-03-28T22:03:21.917+0000,2 days 12:00:09.322000
+CSD-7745,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7745,2025-03-28T14:09:00.148+0000,0 days 03:19:21.372000
+CSD-7743,-1,Outlier (Noise),N/A (Outlier),CSD-7743,2025-03-27T12:18:36.991+0000,46 days 23:18:22.500000
+CSD-7742,-1,Outlier (Noise),N/A (Outlier),CSD-7742,2025-03-27T12:12:05.082+0000,0 days 01:21:03.611000
+CSD-7740,11,SSL Certificate Expiration,Infrastructure/Security,CSD-7740,2025-03-27T10:53:48.434+0000,0 days 01:37:15.849000
+CSD-7739,7,API Rate Limiting,External API/System Issue,CSD-7739,2025-03-27T04:24:47.762+0000,5 days 08:51:47.117000
+CSD-7738,-1,Outlier (Noise),N/A (Outlier),CSD-7738,2025-03-27T00:51:39.294+0000,53 days 10:01:58.428000
+CSD-7736,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7736,2025-03-26T17:50:08.029+0000,0 days 01:44:38.223000
+CSD-7735,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7735,2025-03-26T14:57:06.912+0000,0 days 21:39:26.467000
+CSD-7734,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7734,2025-03-26T10:34:00.734+0000,0 days 02:20:33.224000
+CSD-7732,-1,Outlier (Noise),N/A (Outlier),CSD-7732,2025-03-26T02:50:18.142+0000,0 days 14:08:22.822000
+CSD-7731,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7731,2025-03-26T02:48:42.217+0000,0 days 14:15:34.710000
+CSD-7730,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7730,2025-03-25T22:39:42.754+0000,9 days 16:44:54.736000
+CSD-7729,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7729,2025-03-25T18:54:40.642+0000,14 days 19:31:03.692000
+CSD-7725,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7725,2025-03-25T15:02:54.986+0000,1 days 01:07:30.453000
+CSD-7724,-1,Outlier (Noise),N/A (Outlier),CSD-7724,2025-03-25T14:54:40.520+0000,0 days 00:19:20.118000
+CSD-7722,-1,Outlier (Noise),N/A (Outlier),CSD-7722,2025-03-25T13:45:16.204+0000,0 days 03:10:26.740000
+CSD-7720,-1,Outlier (Noise),N/A (Outlier),CSD-7720,2025-03-25T10:16:21.002+0000,1 days 09:27:31.479000
+CSD-7718,-1,Outlier (Noise),N/A (Outlier),CSD-7718,2025-03-25T09:57:31.527+0000,6 days 03:28:00.738000
+CSD-7717,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7717,2025-03-25T02:21:54.705+0000,0 days 08:28:31.477000
+CSD-7716,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7716,2025-03-24T19:32:55.718+0000,0 days 00:36:55.758000
+CSD-7715,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7715,2025-03-24T19:23:42.838+0000,0 days 00:48:20.518000
+CSD-7713,-1,Outlier (Noise),N/A (Outlier),CSD-7713,2025-03-24T17:02:29.515+0000,0 days 01:15:30.322000
+CSD-7712,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7712,2025-03-24T15:25:17.907+0000,1 days 18:31:11.181000
+CSD-7711,-1,Outlier (Noise),N/A (Outlier),CSD-7711,2025-03-24T15:11:46.727+0000,0 days 01:13:15.164000
+CSD-7710,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7710,2025-03-24T10:46:53.809+0000,2 days 02:32:44.750000
+CSD-7709,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7709,2025-03-24T10:16:19.389+0000,45 days 08:15:17.536000
+CSD-7708,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7708,2025-03-24T06:37:30.419+0000,44 days 06:23:57.313000
+CSD-7706,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7706,2025-03-23T19:18:37.570+0000,0 days 15:06:00.515000
+CSD-7703,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7703,2025-03-22T06:13:43.173+0000,34 days 05:54:37.830000
+CSD-7702,-1,Outlier (Noise),N/A (Outlier),CSD-7702,2025-03-21T19:54:33.021+0000,2 days 18:18:13.542000
+CSD-7701,-1,Outlier (Noise),N/A (Outlier),CSD-7701,2025-03-21T17:19:43.305+0000,12 days 20:39:54.172000
+CSD-7700,-1,Outlier (Noise),N/A (Outlier),CSD-7700,2025-03-21T16:55:02.900+0000,0 days 00:59:23.224000
+CSD-7698,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7698,2025-03-20T23:23:14.298+0000,3 days 16:15:53.435000
+CSD-7697,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7697,2025-03-20T21:45:38.536+0000,48 days 20:52:56.105000
+CSD-7696,-1,Outlier (Noise),N/A (Outlier),CSD-7696,2025-03-20T17:25:59.757+0000,4 days 21:05:57.950000
+CSD-7695,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7695,2025-03-20T16:09:22.649+0000,0 days 00:32:38.559000
+CSD-7690,-1,Outlier (Noise),N/A (Outlier),CSD-7690,2025-03-20T13:31:42.937+0000,0 days 00:10:16.834000
+CSD-7688,-1,Outlier (Noise),N/A (Outlier),CSD-7688,2025-03-20T12:56:53.207+0000,1 days 00:45:28.116000
+CSD-7686,7,API Rate Limiting,External API/System Issue,CSD-7686,2025-03-20T03:19:32.348+0000,0 days 10:04:59.863000
+CSD-7684,-1,Outlier (Noise),N/A (Outlier),CSD-7684,2025-03-20T00:34:17.467+0000,0 days 10:57:09.803000
+CSD-7682,10,Custom Scripting Issues,Custom Scripting Failure,CSD-7682,2025-03-19T16:07:56.802+0000,8 days 03:14:54.720000
+CSD-7680,-1,Outlier (Noise),N/A (Outlier),CSD-7680,2025-03-19T13:06:20.775+0000,0 days 00:27:38.085000
+CSD-7679,-1,Outlier (Noise),N/A (Outlier),CSD-7679,2025-03-19T12:59:44.679+0000,5 days 07:21:03.766000
+CSD-7674,-1,Outlier (Noise),N/A (Outlier),CSD-7674,2025-03-19T02:30:42.033+0000,49 days 12:22:01.871000
+CSD-7672,-1,Outlier (Noise),N/A (Outlier),CSD-7672,2025-03-18T18:59:44.903+0000,0 days 01:45:55.686000
+CSD-7671,-1,Outlier (Noise),N/A (Outlier),CSD-7671,2025-03-18T16:56:14.675+0000,5 days 23:28:36.981000
+CSD-7669,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7669,2025-03-18T12:42:51.830+0000,0 days 03:47:28.290000
+CSD-7668,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7668,2025-03-18T12:22:15.163+0000,9 days 06:58:32.592000
+CSD-7667,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7667,2025-03-18T08:40:48.726+0000,0 days 02:46:45.986000
+CSD-7666,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7666,2025-03-18T08:18:51.418+0000,8 days 03:42:10.124000
+CSD-7662,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7662,2025-03-17T15:46:58.544+0000,1 days 00:57:41.624000
+CSD-7660,-1,Outlier (Noise),N/A (Outlier),CSD-7660,2025-03-17T12:57:43.795+0000,6 days 23:50:31.117000
+CSD-7659,-1,Outlier (Noise),N/A (Outlier),CSD-7659,2025-03-17T11:19:44.104+0000,0 days 00:27:44.568000
+CSD-7658,-1,Outlier (Noise),N/A (Outlier),CSD-7658,2025-03-16T14:29:42.970+0000,1 days 01:48:10.844000
+CSD-7657,-1,Outlier (Noise),N/A (Outlier),CSD-7657,2025-03-14T17:24:13.403+0000,0 days 03:08:40.999000
+CSD-7656,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7656,2025-03-14T15:39:21.713+0000,0 days 03:02:53.868000
+CSD-7655,-1,Outlier (Noise),N/A (Outlier),CSD-7655,2025-03-14T14:14:45.387+0000,0 days 00:18:21.631000
+CSD-7653,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7653,2025-03-14T13:35:37.598+0000,19 days 17:10:49.221000
+CSD-7652,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7652,2025-03-14T13:13:15.163+0000,0 days 03:02:53.734000
+CSD-7651,-1,Outlier (Noise),N/A (Outlier),CSD-7651,2025-03-14T10:15:42.260+0000,3 days 03:30:58.862000
+CSD-7650,-1,Outlier (Noise),N/A (Outlier),CSD-7650,2025-03-14T07:23:42.921+0000,60 days 03:29:51.592000
+CSD-7649,-1,Outlier (Noise),N/A (Outlier),CSD-7649,2025-03-13T21:24:13.178+0000,7 days 22:18:41.703000
+CSD-7648,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7648,2025-03-13T19:44:42.926+0000,0 days 00:33:10.073000
+CSD-7647,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7647,2025-03-13T18:01:02.304+0000,0 days 01:26:45.892000
+CSD-7643,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7643,2025-03-13T09:23:45.816+0000,0 days 07:09:14.887000
+CSD-7642,-1,Outlier (Noise),N/A (Outlier),CSD-7642,2025-03-13T09:22:52.557+0000,61 days 01:30:23.645000
+CSD-7641,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7641,2025-03-13T07:11:48.304+0000,4 days 03:58:58.337000
+CSD-7640,-1,Outlier (Noise),N/A (Outlier),CSD-7640,2025-03-12T18:35:38.622+0000,0 days 00:15:28.275000
+CSD-7639,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7639,2025-03-12T18:13:51.431+0000,0 days 00:26:44.631000
+CSD-7638,-1,Outlier (Noise),N/A (Outlier),CSD-7638,2025-03-12T15:56:13.019+0000,0 days 01:05:50.111000
+CSD-7637,-1,Outlier (Noise),N/A (Outlier),CSD-7637,2025-03-12T15:54:38.491+0000,0 days 01:07:40.093000
+CSD-7636,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7636,2025-03-12T15:30:49.826+0000,0 days 00:23:23.384000
+CSD-7635,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7635,2025-03-12T14:45:34.419+0000,0 days 08:14:22.024000
+CSD-7632,-1,Outlier (Noise),N/A (Outlier),CSD-7632,2025-03-12T12:43:43.991+0000,1 days 20:23:04.445000
+CSD-7631,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7631,2025-03-12T10:50:15.168+0000,0 days 01:06:20.594000
+CSD-7629,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7629,2025-03-12T07:43:13.529+0000,1 days 07:58:13.825000
+CSD-7628,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7628,2025-03-11T18:59:35.771+0000,6 days 19:47:41.514000
+CSD-7627,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7627,2025-03-11T17:07:37.365+0000,0 days 00:43:47.655000
+CSD-7626,10,Custom Scripting Issues,Custom Scripting Failure,CSD-7626,2025-03-11T13:28:12.468+0000,0 days 00:54:52.542000
+CSD-7624,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7624,2025-03-11T11:32:44.988+0000,6 days 02:13:27.304000
+CSD-7622,-1,Outlier (Noise),N/A (Outlier),CSD-7622,2025-03-11T09:15:39.390+0000,1 days 00:38:53.165000
+CSD-7620,-1,Outlier (Noise),N/A (Outlier),CSD-7620,2025-03-11T09:04:04.259+0000,1 days 07:47:47.903000
+CSD-7618,-1,Outlier (Noise),N/A (Outlier),CSD-7618,2025-03-11T05:46:43.152+0000,0 days 07:32:00.692000
+CSD-7617,-1,Outlier (Noise),N/A (Outlier),CSD-7617,2025-03-10T15:43:29.658+0000,7 days 18:53:01.580000
+CSD-7616,-1,Outlier (Noise),N/A (Outlier),CSD-7616,2025-03-10T15:17:34.011+0000,0 days 00:53:18.954000
+CSD-7615,-1,Outlier (Noise),N/A (Outlier),CSD-7615,2025-03-10T12:55:43.456+0000,3 days 22:05:49.128000
+CSD-7614,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7614,2025-03-10T12:14:22.064+0000,1 days 02:04:56.834000
+CSD-7613,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7613,2025-03-10T10:21:35.954+0000,17 days 07:55:51.463000
+CSD-7612,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7612,2025-03-10T06:17:22.257+0000,0 days 04:48:52.499000
+CSD-7610,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7610,2025-03-07T21:29:57.534+0000,0 days 00:10:57.626000
+CSD-7609,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7609,2025-03-07T20:40:10.699+0000,0 days 00:40:35.165000
+CSD-7608,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7608,2025-03-07T16:47:56.139+0000,0 days 00:58:25.841000
+CSD-7605,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7605,2025-03-07T15:07:41.261+0000,0 days 03:21:33.215000
+CSD-7603,-1,Outlier (Noise),N/A (Outlier),CSD-7603,2025-03-07T12:47:31.366+0000,0 days 00:00:22.172000
+CSD-7601,13,Partial Table Data Retrieval,User Configuration/Knowledge Gap,CSD-7601,2025-03-07T10:37:35.882+0000,0 days 00:20:19.559000
+CSD-7600,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7600,2025-03-07T06:10:51.649+0000,3 days 07:55:30.917000
+CSD-7599,-1,Outlier (Noise),N/A (Outlier),CSD-7599,2025-03-06T23:28:41.690+0000,0 days 12:04:19.899000
+CSD-7598,-1,Outlier (Noise),N/A (Outlier),CSD-7598,2025-03-06T21:36:37.679+0000,123 days 15:10:54.979000
+CSD-7597,-1,Outlier (Noise),N/A (Outlier),CSD-7597,2025-03-06T17:22:57.276+0000,0 days 00:18:01.013000
+CSD-7596,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7596,2025-03-06T13:27:47.144+0000,5 days 21:38:39.819000
+CSD-7595,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7595,2025-03-06T13:23:47.689+0000,3 days 23:48:03.405000
+CSD-7594,-1,Outlier (Noise),N/A (Outlier),CSD-7594,2025-03-06T13:14:45.615+0000,67 days 07:26:45.427000
+CSD-7593,-1,Outlier (Noise),N/A (Outlier),CSD-7593,2025-03-06T12:52:41.927+0000,0 days 20:38:03.510000
+CSD-7591,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7591,2025-03-06T07:40:43.222+0000,0 days 02:14:14.887000
+CSD-7589,-1,Outlier (Noise),N/A (Outlier),CSD-7589,2025-03-05T13:15:42.328+0000,11 days 21:50:38.425000
+CSD-7586,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7586,2025-03-05T09:13:33.639+0000,0 days 06:43:07.785000
+CSD-7585,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7585,2025-03-05T08:40:21.045+0000,2 days 03:42:56.664000
+CSD-7584,-1,Outlier (Noise),N/A (Outlier),CSD-7584,2025-03-05T08:10:43.887+0000,2 days 05:57:55.950000
+CSD-7582,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7582,2025-03-04T20:05:03.228+0000,0 days 00:35:04.231000
+CSD-7581,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7581,2025-03-04T18:35:28.753+0000,0 days 01:16:16.347000
+CSD-7578,-1,Outlier (Noise),N/A (Outlier),CSD-7578,2025-03-04T11:27:03.535+0000,0 days 02:46:21.917000
+CSD-7575,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7575,2025-03-04T09:12:08.672+0000,0 days 04:14:17.348000
+CSD-7574,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7574,2025-03-04T08:50:54.792+0000,0 days 01:05:16.984000
+CSD-7573,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7573,2025-03-04T08:41:08.843+0000,6 days 05:19:47.859000
+CSD-7572,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7572,2025-03-04T07:58:46.278+0000,0 days 05:38:11.481000
+CSD-7571,-1,Outlier (Noise),N/A (Outlier),CSD-7571,2025-03-04T07:25:19.007+0000,0 days 02:00:21.300000
+CSD-7567,11,SSL Certificate Expiration,Infrastructure/Security,CSD-7567,2025-03-03T17:12:42.884+0000,80 days 21:02:32.235000
+CSD-7566,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7566,2025-03-03T15:16:31.120+0000,0 days 00:38:20.900000
+CSD-7564,-1,Outlier (Noise),N/A (Outlier),CSD-7564,2025-03-03T13:25:27.028+0000,0 days 03:14:54.984000
+CSD-7563,-1,Outlier (Noise),N/A (Outlier),CSD-7563,2025-03-03T09:41:39.899+0000,0 days 00:00:19.806000
+CSD-7562,-1,Outlier (Noise),N/A (Outlier),CSD-7562,2025-03-03T06:42:28.485+0000,1 days 03:21:35.890000
+CSD-7561,-1,Outlier (Noise),N/A (Outlier),CSD-7561,2025-02-28T17:38:21.421+0000,3 days 18:19:06.595000
+CSD-7559,-1,Outlier (Noise),N/A (Outlier),CSD-7559,2025-02-28T15:03:07.010+0000,0 days 02:01:55.812000
+CSD-7558,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7558,2025-02-28T13:55:17.657+0000,0 days 00:49:31.699000
+CSD-7557,-1,Outlier (Noise),N/A (Outlier),CSD-7557,2025-02-28T13:48:00.242+0000,0 days 00:31:15.254000
+CSD-7556,-1,Outlier (Noise),N/A (Outlier),CSD-7556,2025-02-28T12:21:42.277+0000,4 days 21:52:19.057000
+CSD-7555,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7555,2025-02-28T11:22:32.595+0000,6 days 00:10:48.086000
+CSD-7554,-1,Outlier (Noise),N/A (Outlier),CSD-7554,2025-02-28T10:19:43.055+0000,0 days 02:13:49.589000
+CSD-7553,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7553,2025-02-28T05:26:10.046+0000,0 days 05:26:57.420000
+CSD-7552,-1,Outlier (Noise),N/A (Outlier),CSD-7552,2025-02-27T17:34:44.547+0000,0 days 00:52:58.533000
+CSD-7550,-1,Outlier (Noise),N/A (Outlier),CSD-7550,2025-02-27T12:01:25.362+0000,4 days 02:27:53.277000
+CSD-7549,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7549,2025-02-27T11:58:52.696+0000,0 days 00:24:58.273000
+CSD-7546,10,Custom Scripting Issues,Custom Scripting Failure,CSD-7546,2025-02-27T09:41:55.616+0000,0 days 03:57:42.710000
+CSD-7541,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7541,2025-02-26T12:27:12.361+0000,0 days 00:42:01.526000
+CSD-7540,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7540,2025-02-26T11:59:08.527+0000,0 days 03:32:41.397000
+CSD-7539,-1,Outlier (Noise),N/A (Outlier),CSD-7539,2025-02-26T10:30:46.985+0000,22 days 03:20:13.644000
+CSD-7538,-1,Outlier (Noise),N/A (Outlier),CSD-7538,2025-02-26T10:12:39.889+0000,0 days 01:52:44.142000
+CSD-7537,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7537,2025-02-25T18:14:27.561+0000,0 days 00:56:32.135000
+CSD-7536,-1,Outlier (Noise),N/A (Outlier),CSD-7536,2025-02-25T16:34:47.917+0000,281 days 20:14:06.803000
+CSD-7535,12,Production Patching Issues,Infrastructure/Security,CSD-7535,2025-02-25T16:11:47.052+0000,1 days 23:13:25.039000
+CSD-7534,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7534,2025-02-25T16:02:04.218+0000,0 days 00:42:06.580000
+CSD-7533,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7533,2025-02-25T13:10:57.542+0000,0 days 00:32:42.022000
+CSD-7532,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7532,2025-02-25T12:11:47.415+0000,0 days 00:08:57.011000
+CSD-7530,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7530,2025-02-24T20:22:02.269+0000,0 days 00:48:01.390000
+CSD-7529,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7529,2025-02-24T16:41:22.809+0000,0 days 00:46:44.861000
+CSD-7527,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7527,2025-02-24T15:32:13.827+0000,0 days 00:43:04.040000
+CSD-7525,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7525,2025-02-24T11:38:14.963+0000,2 days 23:59:23.177000
+CSD-7524,-1,Outlier (Noise),N/A (Outlier),CSD-7524,2025-02-24T10:40:16.856+0000,23 days 23:53:41.779000
+CSD-7523,-1,Outlier (Noise),N/A (Outlier),CSD-7523,2025-02-24T09:28:22.479+0000,64 days 06:25:09.300000
+CSD-7522,-1,Outlier (Noise),N/A (Outlier),CSD-7522,2025-02-24T09:28:00.209+0000,72 days 04:06:32.083000
+CSD-7521,-1,Outlier (Noise),N/A (Outlier),CSD-7521,2025-02-21T19:52:03.552+0000,0 days 01:05:51.722000
+CSD-7520,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7520,2025-02-21T17:48:45.532+0000,0 days 01:53:19.524000
+CSD-7518,-1,Outlier (Noise),N/A (Outlier),CSD-7518,2025-02-21T16:24:44.891+0000,0 days 01:20:20.593000
+CSD-7517,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7517,2025-02-21T13:29:37.722+0000,0 days 01:56:58.879000
+CSD-7516,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7516,2025-02-21T13:22:40.652+0000,0 days 01:24:55.100000
+CSD-7515,-1,Outlier (Noise),N/A (Outlier),CSD-7515,2025-02-21T12:40:59.870+0000,6 days 01:34:31.784000
+CSD-7514,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7514,2025-02-21T12:10:58.927+0000,6 days 02:03:01.631000
+CSD-7512,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7512,2025-02-21T03:22:28.900+0000,0 days 06:05:32.478000
+CSD-7505,-1,Outlier (Noise),N/A (Outlier),CSD-7505,2025-02-20T17:40:06.205+0000,1 days 04:26:06.988000
+CSD-7504,-1,Outlier (Noise),N/A (Outlier),CSD-7504,2025-02-20T17:00:09.836+0000,0 days 00:21:24.526000
+CSD-7500,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7500,2025-02-20T11:48:52.471+0000,0 days 01:10:59.774000
+CSD-7499,-1,Outlier (Noise),N/A (Outlier),CSD-7499,2025-02-20T10:20:09.063+0000,0 days 00:01:34.765000
+CSD-7498,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7498,2025-02-20T06:53:00.601+0000,0 days 03:01:30.642000
+CSD-7497,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7497,2025-02-19T20:10:06.560+0000,0 days 00:31:33.329000
+CSD-7496,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7496,2025-02-19T19:39:19.842+0000,0 days 01:01:14.315000
+CSD-7495,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7495,2025-02-19T18:50:58.474+0000,0 days 00:37:16.494000
+CSD-7491,-1,Outlier (Noise),N/A (Outlier),CSD-7491,2025-02-19T14:47:29.005+0000,0 days 02:02:59.649000
+CSD-7490,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7490,2025-02-19T11:25:47.732+0000,0 days 03:21:49.402000
+CSD-7489,-1,Outlier (Noise),N/A (Outlier),CSD-7489,2025-02-19T09:33:56.028+0000,0 days 00:01:02.176000
+CSD-7488,10,Custom Scripting Issues,Custom Scripting Failure,CSD-7488,2025-02-19T09:10:40.593+0000,1 days 07:51:58.299000
+CSD-7486,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7486,2025-02-18T17:02:14.382+0000,0 days 18:11:33.591000
+CSD-7485,-1,Outlier (Noise),N/A (Outlier),CSD-7485,2025-02-18T15:13:38.275+0000,0 days 21:20:23.843000
+CSD-7484,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7484,2025-02-18T14:17:16.194+0000,1 days 20:18:16.896000
+CSD-7483,-1,Outlier (Noise),N/A (Outlier),CSD-7483,2025-02-18T10:38:26.512+0000,1 days 00:48:10.780000
+CSD-7482,-1,Outlier (Noise),N/A (Outlier),CSD-7482,2025-02-18T09:50:22.407+0000,15 days 06:56:06.933000
+CSD-7481,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7481,2025-02-18T08:41:33.972+0000,1 days 06:44:39.509000
+CSD-7480,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7480,2025-02-18T03:39:20.114+0000,6 days 12:04:50.509000
+CSD-7476,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7476,2025-02-17T09:27:36.086+0000,3 days 02:15:51.738000
+CSD-7474,-1,Outlier (Noise),N/A (Outlier),CSD-7474,2025-02-17T08:19:49.638+0000,3 days 08:38:13.213000
+CSD-7473,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7473,2025-02-17T07:53:25.131+0000,11 days 09:45:02.572000
+CSD-7472,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7472,2025-02-17T01:20:15.472+0000,2 days 07:49:20.456000
+CSD-7471,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7471,2025-02-17T01:05:42.982+0000,3 days 15:19:56.587000
+CSD-7469,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7469,2025-02-14T20:38:34.762+0000,0 days 00:53:13.491000
+CSD-7468,-1,Outlier (Noise),N/A (Outlier),CSD-7468,2025-02-14T17:37:41.779+0000,0 days 02:56:16.486000
+CSD-7466,-1,Outlier (Noise),N/A (Outlier),CSD-7466,2025-02-14T14:01:23.297+0000,0 days 00:16:11.907000
+CSD-7465,-1,Outlier (Noise),N/A (Outlier),CSD-7465,2025-02-14T13:34:37.457+0000,11 days 21:29:36.763000
+CSD-7463,-1,Outlier (Noise),N/A (Outlier),CSD-7463,2025-02-14T09:59:38.148+0000,7 days 10:33:44.122000
+CSD-7462,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7462,2025-02-14T03:47:09.852+0000,6 days 12:48:05.501000
+CSD-7460,-1,Outlier (Noise),N/A (Outlier),CSD-7460,2025-02-13T22:55:29.832+0000,0 days 10:42:13.800000
+CSD-7458,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7458,2025-02-13T19:23:56.132+0000,5 days 23:57:32.312000
+CSD-7457,-1,Outlier (Noise),N/A (Outlier),CSD-7457,2025-02-13T18:26:16.604+0000,0 days 00:12:31.460000
+CSD-7456,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7456,2025-02-13T18:15:42.799+0000,0 days 22:19:36.476000
+CSD-7455,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7455,2025-02-13T16:15:47.932+0000,0 days 00:01:43.280000
+CSD-7454,-1,Outlier (Noise),N/A (Outlier),CSD-7454,2025-02-13T14:41:17.020+0000,0 days 00:48:14.620000
+CSD-7452,-1,Outlier (Noise),N/A (Outlier),CSD-7452,2025-02-13T12:00:43.071+0000,0 days 01:03:30.669000
+CSD-7451,-1,Outlier (Noise),N/A (Outlier),CSD-7451,2025-02-13T11:53:20.920+0000,6 days 22:02:47.208000
+CSD-7448,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7448,2025-02-12T22:47:42.958+0000,8 days 13:33:36.595000
+CSD-7447,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7447,2025-02-12T19:47:47.745+0000,6 days 20:03:35.227000
+CSD-7444,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7444,2025-02-12T17:33:19.578+0000,2 days 03:14:33.751000
+CSD-7442,-1,Outlier (Noise),N/A (Outlier),CSD-7442,2025-02-12T15:42:46.252+0000,13 days 22:35:54.976000
+CSD-7439,-1,Outlier (Noise),N/A (Outlier),CSD-7439,2025-02-12T14:57:59.589+0000,41 days 21:28:13.404000
+CSD-7438,-1,Outlier (Noise),N/A (Outlier),CSD-7438,2025-02-12T11:55:42.831+0000,0 days 02:36:26.566000
+CSD-7437,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7437,2025-02-12T09:29:42.997+0000,0 days 06:33:25.113000
+CSD-7435,-1,Outlier (Noise),N/A (Outlier),CSD-7435,2025-02-12T07:49:22.741+0000,0 days 02:51:39.376000
+CSD-7434,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7434,2025-02-11T22:16:33.064+0000,0 days 12:34:43.717000
+CSD-7433,-1,Outlier (Noise),N/A (Outlier),CSD-7433,2025-02-11T21:12:46.358+0000,0 days 13:07:21.144000
+CSD-7431,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7431,2025-02-11T09:35:39.524+0000,2 days 02:21:14.238000
+CSD-7430,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7430,2025-02-11T08:22:44.793+0000,0 days 02:26:19.575000
+CSD-7429,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7429,2025-02-10T23:15:48.297+0000,2 days 17:47:40.971000
+CSD-7428,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7428,2025-02-10T21:43:31.837+0000,0 days 00:37:42.016000
+CSD-7427,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7427,2025-02-10T17:07:40.299+0000,0 days 01:16:56.465000
+CSD-7426,-1,Outlier (Noise),N/A (Outlier),CSD-7426,2025-02-10T16:50:46.795+0000,0 days 01:58:44.363000
+CSD-7425,-1,Outlier (Noise),N/A (Outlier),CSD-7425,2025-02-10T16:38:42.877+0000,0 days 00:19:32.441000
+CSD-7424,-1,Outlier (Noise),N/A (Outlier),CSD-7424,2025-02-10T07:08:44.065+0000,0 days 09:19:22.551000
+CSD-7423,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7423,2025-02-10T06:53:10.288+0000,0 days 04:23:58.459000
+CSD-7422,-1,Outlier (Noise),N/A (Outlier),CSD-7422,2025-02-10T06:02:32.641+0000,1 days 05:58:15.788000
+CSD-7421,-1,Outlier (Noise),N/A (Outlier),CSD-7421,2025-02-08T21:21:45.480+0000,1 days 14:32:18.976000
+CSD-7420,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7420,2025-02-08T12:26:43.099+0000,2 days 04:01:08.891000
+CSD-7419,-1,Outlier (Noise),N/A (Outlier),CSD-7419,2025-02-07T16:16:10.406+0000,0 days 00:56:48.871000
+CSD-7418,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7418,2025-02-07T14:59:42.765+0000,0 days 01:13:29.937000
+CSD-7417,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7417,2025-02-07T13:15:06.597+0000,0 days 00:48:41.457000
+CSD-7416,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7416,2025-02-07T11:56:10.137+0000,19 days 22:39:12.506000
+CSD-7415,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7415,2025-02-07T11:39:21.660+0000,0 days 00:46:12.280000
+CSD-7414,-1,Outlier (Noise),N/A (Outlier),CSD-7414,2025-02-07T10:51:03.403+0000,6 days 22:12:44.035000
+CSD-7413,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7413,2025-02-07T09:32:46.885+0000,0 days 01:31:18.032000
+CSD-7412,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7412,2025-02-06T22:23:25.445+0000,0 days 10:59:11.592000
+CSD-7411,-1,Outlier (Noise),N/A (Outlier),CSD-7411,2025-02-06T19:38:31.273+0000,0 days 00:10:59.075000
+CSD-7410,-1,Outlier (Noise),N/A (Outlier),CSD-7410,2025-02-06T11:13:44.332+0000,48 days 00:36:31.637000
+CSD-7409,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7409,2025-02-06T10:45:10.671+0000,0 days 04:39:32.536000
+CSD-7407,10,Custom Scripting Issues,Custom Scripting Failure,CSD-7407,2025-02-06T08:16:07.386+0000,4 days 08:24:56.238000
+CSD-7406,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7406,2025-02-05T21:43:16.127+0000,0 days 00:07:34.735000
+CSD-7404,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7404,2025-02-05T17:15:45.106+0000,43 days 19:51:22.037000
+CSD-7403,7,API Rate Limiting,External API/System Issue,CSD-7403,2025-02-05T14:19:56.528+0000,1 days 23:26:31.219000
+CSD-7400,9,IP Whitelisting Issues,Infrastructure/Security,CSD-7400,2025-02-05T11:54:43.968+0000,0 days 01:18:26.208000
+CSD-7399,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7399,2025-02-05T10:05:54.485+0000,0 days 01:18:09.777000
+CSD-7398,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7398,2025-02-05T08:47:52.872+0000,0 days 01:58:01.457000
+CSD-7395,-1,Outlier (Noise),N/A (Outlier),CSD-7395,2025-02-04T16:43:37.057+0000,1 days 19:58:37.863000
+CSD-7394,-1,Outlier (Noise),N/A (Outlier),CSD-7394,2025-02-04T15:26:48.684+0000,20 days 04:42:04.120000
+CSD-7393,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7393,2025-02-04T15:10:40.587+0000,0 days 03:04:42.477000
+CSD-7392,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7392,2025-02-04T15:02:47.244+0000,5 days 21:24:38.600000
+CSD-7391,-1,Outlier (Noise),N/A (Outlier),CSD-7391,2025-02-04T11:58:58.169+0000,0 days 03:03:42.359000
+CSD-7390,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7390,2025-02-04T11:56:37.657+0000,0 days 01:11:40.918000
+CSD-7388,9,IP Whitelisting Issues,Infrastructure/Security,CSD-7388,2025-02-04T10:00:54.889+0000,0 days 00:31:42.526000
+CSD-7386,-1,Outlier (Noise),N/A (Outlier),CSD-7386,2025-02-04T06:42:45.218+0000,0 days 03:56:18.485000
+CSD-7385,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7385,2025-02-03T20:35:32.741+0000,0 days 18:29:10.202000
+CSD-7382,-1,Outlier (Noise),N/A (Outlier),CSD-7382,2025-02-03T16:05:18.621+0000,0 days 03:31:30.320000
+CSD-7381,-1,Outlier (Noise),N/A (Outlier),CSD-7381,2025-02-03T15:32:22.804+0000,1 days 17:33:00.333000
+CSD-7380,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7380,2025-02-03T10:07:16.263+0000,0 days 00:06:23.022000
+CSD-7379,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7379,2025-02-03T09:38:07.793+0000,0 days 00:54:31.150000
+CSD-7378,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7378,2025-02-03T09:26:36.039+0000,1 days 00:16:22.599000
+CSD-7370,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7370,2025-01-31T11:08:19.391+0000,0 days 00:39:32.471000
+CSD-7369,12,Production Patching Issues,Infrastructure/Security,CSD-7369,2025-01-31T10:25:50.260+0000,0 days 05:53:14.456000
+CSD-7366,-1,Outlier (Noise),N/A (Outlier),CSD-7366,2025-01-30T18:54:44.336+0000,13 days 20:00:47.164000
+CSD-7364,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7364,2025-01-30T16:45:44.481+0000,0 days 00:22:09.905000
+CSD-7363,-1,Outlier (Noise),N/A (Outlier),CSD-7363,2025-01-30T16:14:40.289+0000,0 days 02:13:25.099000
+CSD-7358,-1,Outlier (Noise),N/A (Outlier),CSD-7358,2025-01-30T11:04:34.970+0000,0 days 02:23:08.447000
+CSD-7357,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7357,2025-01-30T11:02:02.127+0000,5 days 05:27:23.574000
+CSD-7356,3,FTP File Processing,Internal Platform/Connector Bug,CSD-7356,2025-01-30T10:39:57.225+0000,0 days 02:03:00.603000
+CSD-7355,-1,Outlier (Noise),N/A (Outlier),CSD-7355,2025-01-30T09:46:21.942+0000,0 days 04:50:18.690000
+CSD-7354,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7354,2025-01-30T09:26:57.366+0000,0 days 04:08:12.025000
+CSD-7353,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7353,2025-01-30T06:39:54.050+0000,0 days 03:56:41.560000
+CSD-7352,7,API Rate Limiting,External API/System Issue,CSD-7352,2025-01-29T21:51:40.536+0000,0 days 12:12:08.583000
+CSD-7351,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7351,2025-01-29T14:59:07.391+0000,7 days 20:45:57.191000
+CSD-7348,-1,Outlier (Noise),N/A (Outlier),CSD-7348,2025-01-29T13:18:52.476+0000,0 days 02:37:52.111000
+CSD-7347,-1,Outlier (Noise),N/A (Outlier),CSD-7347,2025-01-29T09:31:45.215+0000,0 days 01:23:12.742000
+CSD-7346,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7346,2025-01-28T21:01:49.429+0000,0 days 00:44:46.701000
+CSD-7345,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7345,2025-01-28T20:22:24.853+0000,1 days 17:13:38.394000
+CSD-7340,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7340,2025-01-28T08:54:30.693+0000,0 days 02:20:14.105000
+CSD-7339,-1,Outlier (Noise),N/A (Outlier),CSD-7339,2025-01-28T08:42:14.799+0000,0 days 02:02:39.317000
+CSD-7338,-1,Outlier (Noise),N/A (Outlier),CSD-7338,2025-01-28T08:31:27.405+0000,3 days 01:14:33.339000
+CSD-7336,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7336,2025-01-28T00:46:52.852+0000,0 days 12:24:08.852000
+CSD-7335,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7335,2025-01-27T18:48:17.496+0000,0 days 23:09:50.665000
+CSD-7334,-1,Outlier (Noise),N/A (Outlier),CSD-7334,2025-01-27T16:53:11.541+0000,2 days 21:11:35.148000
+CSD-7332,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7332,2025-01-27T12:06:46.612+0000,0 days 00:12:49.470000
+CSD-7331,-1,Outlier (Noise),N/A (Outlier),CSD-7331,2025-01-27T08:58:35.460+0000,8 days 00:46:41.623000
+CSD-7330,-1,Outlier (Noise),N/A (Outlier),CSD-7330,2025-01-25T15:15:35.301+0000,1 days 20:59:21.752000
+CSD-7329,-1,Outlier (Noise),N/A (Outlier),CSD-7329,2025-01-24T18:13:38.061+0000,0 days 00:39:52.452000
+CSD-7328,-1,Outlier (Noise),N/A (Outlier),CSD-7328,2025-01-24T17:05:32.651+0000,0 days 00:53:55.058000
+CSD-7327,-1,Outlier (Noise),N/A (Outlier),CSD-7327,2025-01-24T16:56:00.477+0000,0 days 04:20:46.127000
+CSD-7326,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7326,2025-01-24T16:44:53.608+0000,2 days 23:13:54.379000
+CSD-7325,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7325,2025-01-24T15:19:50.478+0000,0 days 01:41:32.639000
+CSD-7324,12,Production Patching Issues,Infrastructure/Security,CSD-7324,2025-01-24T11:45:51.420+0000,0 days 01:35:23.333000
+CSD-7323,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7323,2025-01-24T11:01:42.843+0000,59 days 09:20:06.861000
+CSD-7322,-1,Outlier (Noise),N/A (Outlier),CSD-7322,2025-01-24T10:59:37.430+0000,0 days 02:36:33.575000
+CSD-7320,-1,Outlier (Noise),N/A (Outlier),CSD-7320,2025-01-24T08:22:43.189+0000,0 days 01:18:32.841000
+CSD-7318,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7318,2025-01-24T02:22:37.155+0000,3 days 07:57:38.753000
+CSD-7316,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7316,2025-01-23T22:24:58.453+0000,91 days 12:40:36.688000
+CSD-7315,-1,Outlier (Noise),N/A (Outlier),CSD-7315,2025-01-23T16:57:04.382+0000,0 days 00:14:11.924000
+CSD-7310,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7310,2025-01-23T07:58:52.791+0000,0 days 05:04:09.037000
+CSD-7309,-1,Outlier (Noise),N/A (Outlier),CSD-7309,2025-01-23T04:44:56.684+0000,20 days 09:22:25.255000
+CSD-7308,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7308,2025-01-22T22:32:42.552+0000,1 days 16:18:49.347000
+CSD-7307,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7307,2025-01-22T19:27:30.901+0000,14 days 20:59:20.059000
+CSD-7304,10,Custom Scripting Issues,Custom Scripting Failure,CSD-7304,2025-01-22T14:16:21.468+0000,1 days 19:25:25.860000
+CSD-7302,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7302,2025-01-22T11:23:45.116+0000,14 days 00:55:42.946000
+CSD-7299,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7299,2025-01-21T21:09:34.653+0000,7 days 16:16:52.013000
+CSD-7298,-1,Outlier (Noise),N/A (Outlier),CSD-7298,2025-01-21T17:37:11.589+0000,0 days 21:17:40.253000
+CSD-7297,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7297,2025-01-21T14:47:01.361+0000,0 days 02:16:51.552000
+CSD-7296,-1,Outlier (Noise),N/A (Outlier),CSD-7296,2025-01-21T13:09:15.875+0000,62 days 07:13:21.309000
+CSD-7295,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7295,2025-01-21T09:52:34.458+0000,0 days 02:28:46.140000
+CSD-7293,7,API Rate Limiting,External API/System Issue,CSD-7293,2025-01-21T08:51:46.299+0000,23 days 02:47:41.041000
+CSD-7292,7,API Rate Limiting,External API/System Issue,CSD-7292,2025-01-21T08:05:25.977+0000,0 days 08:53:30.622000
+CSD-7291,-1,Outlier (Noise),N/A (Outlier),CSD-7291,2025-01-21T07:52:36.765+0000,0 days 02:35:16.976000
+CSD-7290,-1,Outlier (Noise),N/A (Outlier),CSD-7290,2025-01-20T18:06:24.768+0000,0 days 00:44:43.319000
+CSD-7289,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7289,2025-01-20T11:05:36.936+0000,0 days 00:37:34.515000
+CSD-7288,-1,Outlier (Noise),N/A (Outlier),CSD-7288,2025-01-20T10:48:18.484+0000,0 days 01:03:40.348000
+CSD-7285,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7285,2025-01-20T00:12:01.651+0000,23 days 13:56:09.684000
+CSD-7281,-1,Outlier (Noise),N/A (Outlier),CSD-7281,2025-01-17T17:36:01.038+0000,3 days 20:09:52.645000
+CSD-7280,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7280,2025-01-17T15:39:01.964+0000,2 days 17:28:51.732000
+CSD-7276,-1,Outlier (Noise),N/A (Outlier),CSD-7276,2025-01-17T07:42:02.123+0000,0 days 06:11:40.791000
+CSD-7275,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7275,2025-01-17T07:19:36.026+0000,0 days 06:04:04.194000
+CSD-7274,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7274,2025-01-17T03:56:04.673+0000,0 days 09:23:25.727000
+CSD-7268,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7268,2025-01-16T11:58:41.827+0000,0 days 00:29:52.718000
+CSD-7267,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7267,2025-01-15T22:50:18.134+0000,0 days 10:31:28.935000
+CSD-7265,9,IP Whitelisting Issues,Infrastructure/Security,CSD-7265,2025-01-15T10:36:07.063+0000,0 days 01:04:20.929000
+CSD-7264,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7264,2025-01-15T09:02:24.588+0000,7 days 04:54:18.748000
+CSD-7262,-1,Outlier (Noise),N/A (Outlier),CSD-7262,2025-01-14T19:59:13.546+0000,0 days 13:42:55.602000
+CSD-7259,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7259,2025-01-14T15:47:45.191+0000,65 days 21:15:16.157000
+CSD-7258,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7258,2025-01-14T15:40:06.779+0000,0 days 18:05:22.916000
+CSD-7256,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7256,2025-01-14T14:09:51.408+0000,0 days 01:08:15.971000
+CSD-7254,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7254,2025-01-14T12:53:49.619+0000,0 days 00:23:02.717000
+CSD-7253,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7253,2025-01-14T12:38:27.039+0000,0 days 00:38:53.856000
+CSD-7252,-1,Outlier (Noise),N/A (Outlier),CSD-7252,2025-01-14T03:46:42.817+0000,0 days 06:08:17.648000
+CSD-7251,-1,Outlier (Noise),N/A (Outlier),CSD-7251,2025-01-13T16:50:42.781+0000,0 days 01:48:35.946000
+CSD-7250,-1,Outlier (Noise),N/A (Outlier),CSD-7250,2025-01-13T16:21:44.752+0000,0 days 03:21:47.764000
+CSD-7247,8,Template Import Errors,Internal Platform/Connector Bug,CSD-7247,2025-01-10T12:54:10.869+0000,0 days 00:51:51.455000
+CSD-7246,-1,Outlier (Noise),N/A (Outlier),CSD-7246,2025-01-10T12:18:40.169+0000,0 days 00:13:12.942000
+CSD-7244,-1,Outlier (Noise),N/A (Outlier),CSD-7244,2025-01-10T07:31:50.469+0000,73 days 12:50:21.021000
+CSD-7243,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7243,2025-01-10T01:03:33.421+0000,0 days 11:12:30.908000
+CSD-7238,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7238,2025-01-09T13:58:59.667+0000,0 days 21:39:05.199000
+CSD-7236,-1,Outlier (Noise),N/A (Outlier),CSD-7236,2025-01-09T10:31:33.331+0000,0 days 03:18:26.793000
+CSD-7233,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7233,2025-01-08T10:47:53.692+0000,0 days 02:47:50.910000
+CSD-7232,-1,Outlier (Noise),N/A (Outlier),CSD-7232,2025-01-08T08:09:42.944+0000,0 days 21:55:07.809000
+CSD-7230,6,Date Formatting Configuration,User Configuration/Knowledge Gap,CSD-7230,2025-01-07T16:20:56.043+0000,1 days 21:24:45.635000
+CSD-7228,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7228,2025-01-07T14:57:20.661+0000,0 days 01:26:06.930000
+CSD-7226,-1,Outlier (Noise),N/A (Outlier),CSD-7226,2025-01-07T10:03:06.449+0000,0 days 02:46:34.621000
+CSD-7225,0,Invalid API Parameters,Integration Design/Logic Error,CSD-7225,2025-01-07T10:01:50.937+0000,0 days 03:00:15.437000
+CSD-7224,-1,Outlier (Noise),N/A (Outlier),CSD-7224,2025-01-07T05:46:42.812+0000,3 days 11:10:53.650000
+CSD-7223,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7223,2025-01-06T15:13:53.818+0000,0 days 06:05:14.017000
+CSD-7219,7,API Rate Limiting,External API/System Issue,CSD-7219,2025-01-06T09:20:49.037+0000,7 days 03:50:50.226000
+CSD-7218,-1,Outlier (Noise),N/A (Outlier),CSD-7218,2025-01-03T21:56:44.737+0000,23 days 13:12:13.863000
+CSD-7216,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7216,2025-01-03T09:23:15.403+0000,7 days 01:43:35.627000
+CSD-7215,-1,Outlier (Noise),N/A (Outlier),CSD-7215,2025-01-03T09:04:43.340+0000,18 days 08:16:33.392000
+CSD-7214,5,Platform Integration Errors,Internal Platform/Connector Bug,CSD-7214,2025-01-03T07:22:22.884+0000,0 days 04:11:15.832000
+CSD-7213,1,OAuth Authentication Issues,User Configuration/Knowledge Gap,CSD-7213,2025-01-02T19:55:42.790+0000,19 days 19:20:13.864000
+CSD-7211,4,Webhook Integration Issues,Internal Platform/Connector Bug,CSD-7211,2025-01-02T13:48:10.509+0000,0 days 00:11:29.943000
+CSD-7210,-1,Outlier (Noise),N/A (Outlier),CSD-7210,2025-01-02T10:08:22.147+0000,5 days 07:39:37.677000
+CSD-7208,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7208,2025-01-02T08:04:47.925+0000,0 days 01:57:20.260000
+CSD-7207,2,Cycle Execution Failure,Internal Platform/Connector Bug,CSD-7207,2025-01-01T23:37:44.446+0000,0 days 10:24:27.526000
